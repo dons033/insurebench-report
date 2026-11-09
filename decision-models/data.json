@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-29",
+  "updated": "2026-11-08",
   "rows": [
     {
       "workload": "broader150",
@@ -1663,6 +1663,60 @@
       },
       "confident_errors": 1,
       "hidden_reason": ""
+    },
+    {
+      "workload": "broader150",
+      "id": "morph",
+      "name": "Morph Reflex",
+      "correct": 142,
+      "total": 150,
+      "packets": 50,
+      "seconds": 0.8260334499937017,
+      "cost": 0.12597848,
+      "deployment": "API",
+      "open_weights": false,
+      "local_deployable": false,
+      "unknown_charges": 0,
+      "questions": 4,
+      "cost_basis": "Reported charges",
+      "date": "2026-11-08",
+      "source": "current_run/decision_morph_20261108_v01/summary.json",
+      "model_id": "morph/reflex",
+      "provider": "Morph",
+      "diagnostics": {
+        "correct": 47,
+        "total": 50,
+        "accuracy": 0.94
+      },
+      "confident_errors": 0,
+      "hidden_reason": ""
+    },
+    {
+      "workload": "broader150",
+      "id": "parallel",
+      "name": "Parallel Decisions Fast",
+      "correct": 139,
+      "total": 150,
+      "packets": 50,
+      "seconds": 0.6365134500083514,
+      "cost": 0.0,
+      "deployment": "API",
+      "open_weights": false,
+      "local_deployable": false,
+      "unknown_charges": 0,
+      "questions": 4,
+      "cost_basis": "Free route",
+      "date": "2026-11-08",
+      "source": "current_run/decision_parallel_20261108_v01/summary.json",
+      "model_id": "parallel/decisions-fast:free",
+      "provider": "Parallel",
+      "diagnostics": {
+        "correct": 48,
+        "total": 50,
+        "accuracy": 0.96
+      },
+      "confident_errors": 2,
+      "hidden_reason": "Uses live web retrieval. Select to include in charts."
     }
   ],
   "workloads": [
@@ -3635,6 +3689,188 @@
       "failed_attempts": 0,
       "unknown_charge_attempts": 0,
       "accounted_usd": 0.003451455
+    },
+    {
+      "id": "morph",
+      "size": 1,
+      "seconds": 0.5734919999958947,
+      "cost": 0.03261672,
+      "requests": 50,
+      "native": true,
+      "correct": 47,
+      "total": 50,
+      "source": "current_run/decision_morph_20261108_v01/summary.json",
+      "fixed_ten_quality": null,
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.001630836
+    },
+    {
+      "id": "morph",
+      "size": 10,
+      "seconds": 1.0908079499786254,
+      "cost": 0.03090684,
+      "requests": 10,
+      "native": true,
+      "correct": 94,
+      "total": 100,
+      "source": "current_run/decision_morph_20261108_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 10,
+        "correct": 94,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.003090684
+    },
+    {
+      "id": "morph",
+      "size": 25,
+      "seconds": 1.9872784499893896,
+      "cost": 0.03146504,
+      "requests": 10,
+      "native": true,
+      "correct": 240,
+      "total": 250,
+      "source": "current_run/decision_morph_20261108_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 25,
+        "correct": 94,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.00786626
+    },
+    {
+      "id": "morph",
+      "size": 50,
+      "seconds": 4.026228900009301,
+      "cost": 0.035309268,
+      "requests": 10,
+      "native": true,
+      "correct": 483,
+      "total": 500,
+      "source": "current_run/decision_morph_20261108_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 50,
+        "correct": 94,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.017654634
+    },
+    {
+      "id": "morph",
+      "size": 100,
+      "seconds": 7.665306800015969,
+      "cost": 0.037714168,
+      "requests": 10,
+      "native": true,
+      "correct": 959,
+      "total": 1000,
+      "source": "current_run/decision_morph_20261108_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 100,
+        "correct": 94,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.037714168
+    },
+    {
+      "id": "parallel",
+      "size": 1,
+      "seconds": 0.6934758000134025,
+      "cost": 0.0,
+      "requests": 50,
+      "native": true,
+      "correct": 46,
+      "total": 50,
+      "source": "current_run/decision_parallel_20261108_v01/summary.json",
+      "fixed_ten_quality": null,
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "parallel",
+      "size": 10,
+      "seconds": 0.6816990499792155,
+      "cost": 0.0,
+      "requests": 10,
+      "native": true,
+      "correct": 95,
+      "total": 100,
+      "source": "current_run/decision_parallel_20261108_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 10,
+        "correct": 95,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "parallel",
+      "size": 25,
+      "seconds": 0.7630376500019338,
+      "cost": 0.0,
+      "requests": 10,
+      "native": true,
+      "correct": 237,
+      "total": 250,
+      "source": "current_run/decision_parallel_20261108_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 25,
+        "correct": 94,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "parallel",
+      "size": 50,
+      "seconds": 0.9043125000025611,
+      "cost": 0.0,
+      "requests": 10,
+      "native": true,
+      "correct": 474,
+      "total": 500,
+      "source": "current_run/decision_parallel_20261108_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 50,
+        "correct": 94,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "parallel",
+      "size": 100,
+      "seconds": 1.0683575499569997,
+      "cost": 0.0,
+      "requests": 10,
+      "native": true,
+      "correct": 965,
+      "total": 1000,
+      "source": "current_run/decision_parallel_20261108_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 100,
+        "correct": 96,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
     }
   ],
   "models": {
@@ -3873,6 +4109,16 @@
     },
     "elephant_paid": {
       "name": "Elephant 1",
+      "open_weights": false,
+      "local_deployable": false
+    },
+    "morph": {
+      "name": "Morph Reflex",
+      "open_weights": false,
+      "local_deployable": false
+    },
+    "parallel": {
+      "name": "Parallel Decisions Fast",
       "open_weights": false,
       "local_deployable": false
     }
@@ -4152,6 +4398,28 @@
       "open_weights": null,
       "locally_deployable": null,
       "official_source": "https://openrouter.ai/baseten/elephant-1"
+    },
+    {
+      "requested_model_id": "morph/reflex",
+      "display_name": "Morph Reflex",
+      "status": "evaluated",
+      "provider": "Morph",
+      "input_usd_per_million": 0.042,
+      "open_weights": null,
+      "locally_deployable": null,
+      "official_source": "https://openrouter.ai/morph/reflex",
+      "note": ""
+    },
+    {
+      "requested_model_id": "parallel/decisions-fast:free",
+      "display_name": "Parallel Decisions Fast",
+      "status": "evaluated",
+      "provider": "Parallel",
+      "input_usd_per_million": 0,
+      "open_weights": null,
+      "locally_deployable": null,
+      "official_source": "https://openrouter.ai/parallel/decisions-fast:free",
+      "note": "This route uses live web retrieval."
     }
   ],
   "sources": {
@@ -4213,59 +4481,11 @@
     "current_run/decision_mammoth_paid_combined_20261029_v01/audit.json": "9e52569dde9590f1ca43b4004ee0956df42cff9b9d913d293152f649d8749323",
     "current_run/decision_elephant_paid_accuracy_20261029_v01/summary.json": "38968ae86b58cf15c32ddab2afff5523cf5f6d05163eeabc180c5a5148d9f8dc",
     "current_run/decision_elephant_paid_scaling_20261029_v01/summary.json": "ad7e59e7c434ab202ae03d0fb2c10c6b4b49849f430c713f3e35c83fc22bcf95",
-    "current_run/decision_elephant_paid_combined_20261029_v01/audit.json": "e5ba551875c119bdefe9a112cccfe390f57e31405bb7f5ce8aa7799cc726f846"
+    "current_run/decision_elephant_paid_combined_20261029_v01/audit.json": "e5ba551875c119bdefe9a112cccfe390f57e31405bb7f5ce8aa7799cc726f846",
+    "current_run/decision_morph_20261108_v01/summary.json": "d1586f27a20059a213d7fea37b2d247103bcdf08d3d0370dcd115b9b27f81d03",
+    "current_run/decision_parallel_20261108_v01/summary.json": "bbde1422f8c22fde7ad09caacc404e3738f91fdb74b7ad6397bd15c8ead7bd0b"
   },
   "power_ranking": [
-    {
-      "id": "pplx12",
-      "name": "Perplexity Decider v1.2",
-      "accuracy": 0.96,
-      "cost_regular": 2.0551599999999998e-05,
-      "cost_100": 0.00016918600000000002,
-      "time_regular": 0.4512655498692766,
-      "time_100": 0.6406240500509739,
-      "native_100": true,
-      "workflow_calls": 1,
-      "source": "current_run/decision_pplx12_scaling_20261028_v01/summary.json",
-      "metric_components": {
-        "accuracy": 1.051094890510949,
-        "cost_regular": 2.0,
-        "cost_100": 2.0,
-        "time_regular": 1.0365465208330067,
-        "time_100": 2.0
-      },
-      "components": {
-        "accuracy": 1.051094890510949,
-        "speed": 1.5182732604165032,
-        "cost": 2.0
-      },
-      "score": 1.5231227169758175
-    },
-    {
-      "id": "jev114",
-      "name": "JEV 1.14",
-      "accuracy": 0.96,
-      "cost_regular": 5.647152e-05,
-      "cost_100": 0.00047278140000000005,
-      "time_regular": 0.3114681500082952,
-      "time_100": 0.4034944499944686,
-      "native_100": true,
-      "workflow_calls": 1,
-      "source": "current_run/decision_jev114_scaling_20261014_v01/summary.json",
-      "metric_components": {
-        "accuracy": 1.051094890510949,
-        "cost_regular": 1.2774826015965977,
-        "cost_100": 2.0,
-        "time_regular": 1.5017835232152459,
-        "time_100": 2.0
-      },
-      "components": {
-        "accuracy": 1.051094890510949,
-        "speed": 1.750891761607623,
-        "cost": 1.6387413007982987
-      },
-      "score": 1.4802426509722901
-    },
     {
       "id": "elephant_paid",
       "name": "Elephant 1",
@@ -4278,18 +4498,43 @@
       "workflow_calls": 1,
       "source": "current_run/decision_elephant_paid_scaling_20261029_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0218978102189782,
-        "cost_regular": 1.8481631262335827,
-        "cost_100": 2.0,
-        "time_regular": 1.342133458474943,
-        "time_100": 1.5879234069771926
+        "accuracy": 1.0194174757281553,
+        "cost_regular": 1.940111953394596,
+        "cost_100": 2,
+        "time_regular": 1.4106666309329108,
+        "time_100": 1.9994496099931969
       },
       "components": {
-        "accuracy": 1.0218978102189782,
-        "speed": 1.4650284327260676,
-        "cost": 1.9240815631167913
+        "accuracy": 1.0194174757281553,
+        "speed": 1.705058120463054,
+        "cost": 1.970055976697298
       },
-      "score": 1.4703359353539458
+      "score": 1.5648438576295025
+    },
+    {
+      "id": "pplx12",
+      "name": "Perplexity Decider v1.2",
+      "accuracy": 0.96,
+      "cost_regular": 2.0551599999999998e-05,
+      "cost_100": 0.00016918600000000002,
+      "time_regular": 0.4512655498692766,
+      "time_100": 0.6406240500509739,
+      "native_100": true,
+      "workflow_calls": 1,
+      "source": "current_run/decision_pplx12_scaling_20261028_v01/summary.json",
+      "metric_components": {
+        "accuracy": 1.0485436893203883,
+        "cost_regular": 2,
+        "cost_100": 2,
+        "time_regular": 1.0894755503750277,
+        "time_100": 2
+      },
+      "components": {
+        "accuracy": 1.0485436893203883,
+        "speed": 1.5447377751875138,
+        "cost": 2
+      },
+      "score": 1.531093821502634
     },
     {
       "id": "d11",
@@ -4303,18 +4548,43 @@
       "workflow_calls": 1,
       "source": "current_run/decision_d11_scaling_20261027_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0437956204379562,
-        "cost_regular": 2.0,
-        "cost_100": 2.0,
-        "time_regular": 1.0922198590459413,
-        "time_100": 1.4562081467436871
+        "accuracy": 1.0412621359223302,
+        "cost_regular": 2,
+        "cost_100": 2,
+        "time_regular": 1.147991728444882,
+        "time_100": 1.833599025168473
       },
       "components": {
-        "accuracy": 1.0437956204379562,
-        "speed": 1.2742140028948143,
-        "cost": 2.0
+        "accuracy": 1.0412621359223302,
+        "speed": 1.4907953768066775,
+        "cost": 2
       },
-      "score": 1.4393365411109234
+      "score": 1.510685837576336
+    },
+    {
+      "id": "jev114",
+      "name": "JEV 1.14",
+      "accuracy": 0.96,
+      "cost_regular": 5.647152e-05,
+      "cost_100": 0.00047278140000000005,
+      "time_regular": 0.3114681500082952,
+      "time_100": 0.4034944499944686,
+      "native_100": true,
+      "workflow_calls": 1,
+      "source": "current_run/decision_jev114_scaling_20261014_v01/summary.json",
+      "metric_components": {
+        "accuracy": 1.0485436893203883,
+        "cost_regular": 1.3410392353526168,
+        "cost_100": 2,
+        "time_regular": 1.5784688845264785,
+        "time_100": 2
+      },
+      "components": {
+        "accuracy": 1.0485436893203883,
+        "speed": 1.7892344422632394,
+        "cost": 1.6705196176763084
+      },
+      "score": 1.5027659164199787
     },
     {
       "id": "microsoft",
@@ -4328,18 +4598,18 @@
       "workflow_calls": 1,
       "source": "current_run/microsoft_scaling/summary.json",
       "metric_components": {
-        "accuracy": 1.0072992700729928,
-        "cost_regular": 1.913818391980748,
-        "cost_100": 2.0,
-        "time_regular": 0.9452957851574452,
-        "time_100": 1.3353723369798953
+        "accuracy": 1.0048543689320388,
+        "cost_regular": 2,
+        "cost_100": 2,
+        "time_regular": 0.9935652911882381,
+        "time_100": 1.681447409011274
       },
       "components": {
-        "accuracy": 1.0072992700729928,
-        "speed": 1.1403340610686703,
-        "cost": 1.9569091959903742
+        "accuracy": 1.0048543689320388,
+        "speed": 1.3375063500997562,
+        "cost": 2
       },
-      "score": 1.3681808423773456
+      "score": 1.4474535730105984
     },
     {
       "id": "joey_paid",
@@ -4353,18 +4623,18 @@
       "workflow_calls": 1,
       "source": "current_run/decision_joey_paid_scaling_20261029_v01/summary.json",
       "metric_components": {
-        "accuracy": 0.7883211678832116,
-        "cost_regular": 2.0,
-        "cost_100": 2.0,
-        "time_regular": 1.013878440490356,
-        "time_100": 1.6072294099111957
+        "accuracy": 0.7864077669902912,
+        "cost_regular": 2,
+        "cost_100": 2,
+        "time_regular": 1.0656499730266924,
+        "time_100": 2
       },
       "components": {
-        "accuracy": 0.7883211678832116,
-        "speed": 1.3105539252007758,
-        "cost": 2.0
+        "accuracy": 0.7864077669902912,
+        "speed": 1.5328249865133463,
+        "cost": 2
       },
-      "score": 1.3662916976946624
+      "score": 1.439744251167879
     },
     {
       "id": "mercury_paid",
@@ -4378,18 +4648,18 @@
       "workflow_calls": 1,
       "source": "current_run/decision_mercury_scaling_replication_20261013_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0145985401459854,
-        "cost_regular": 2.0,
-        "cost_100": 2.0,
-        "time_regular": 0.7953242266952975,
-        "time_100": 1.1780919981035325
+        "accuracy": 1.012135922330097,
+        "cost_regular": 2,
+        "cost_100": 2,
+        "time_regular": 0.8359357560807906,
+        "time_100": 1.4834063001994946
       },
       "components": {
-        "accuracy": 1.0145985401459854,
-        "speed": 0.986708112399415,
-        "cost": 2.0
+        "accuracy": 1.012135922330097,
+        "speed": 1.1596710281401426,
+        "cost": 2
       },
-      "score": 1.3337688841818
+      "score": 1.3906023168234132
     },
     {
       "id": "luna",
@@ -4403,43 +4673,18 @@
       "workflow_calls": 1,
       "source": "data/exports/decision_scaling_four_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0145985401459854,
-        "cost_regular": 0.5565090740381564,
-        "cost_100": 0.9115055639001335,
-        "time_regular": 1.4178328619448788,
-        "time_100": 2.0
+        "accuracy": 1.012135922330097,
+        "cost_regular": 0.5841962169834609,
+        "cost_100": 1.011930850108988,
+        "time_regular": 1.4902314624198678,
+        "time_100": 2
       },
       "components": {
-        "accuracy": 1.0145985401459854,
-        "speed": 1.7089164309724394,
-        "cost": 0.734007318969145
+        "accuracy": 1.012135922330097,
+        "speed": 1.745115731209934,
+        "cost": 0.7980635335462245
       },
-      "score": 1.15250743002919
-    },
-    {
-      "id": "pplx_flash12",
-      "name": "Perplexity Decider Flash v1.2",
-      "accuracy": 0.88,
-      "cost_regular": 3.31772e-05,
-      "cost_100": 0.0016571,
-      "time_regular": 0.41009635000955313,
-      "time_100": 2.757508550072089,
-      "native_100": true,
-      "workflow_calls": 1,
-      "source": "current_run/decision_pplx_flash12_scaling_20261028_v01/summary.json",
-      "metric_components": {
-        "accuracy": 0.9635036496350365,
-        "cost_regular": 2.0,
-        "cost_100": 0.8579846590860108,
-        "time_regular": 1.140604483989911,
-        "time_100": 0.5687675525995765
-      },
-      "components": {
-        "accuracy": 0.9635036496350365,
-        "speed": 0.8546860182947438,
-        "cost": 1.4289923295430054
-      },
-      "score": 1.0823939991575953
+      "score": 1.1851050623620851
     },
     {
       "id": "mammoth_paid",
@@ -4453,18 +4698,43 @@
       "workflow_calls": 1,
       "source": "current_run/decision_mammoth_paid_scaling_20261029_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0364963503649636,
-        "cost_regular": 0.646857094181754,
-        "cost_100": 1.4417636402618603,
-        "time_regular": 0.871809882070171,
-        "time_100": 1.4203883565863435
+        "accuracy": 1.0339805825242718,
+        "cost_regular": 0.6790391836881086,
+        "cost_100": 1.600610203522862,
+        "time_regular": 0.9163269877433778,
+        "time_100": 1.788496178806081
       },
       "components": {
-        "accuracy": 1.0364963503649636,
-        "speed": 1.1460991193282573,
-        "cost": 1.044310367221807
+        "accuracy": 1.0339805825242718,
+        "speed": 1.3524115832747294,
+        "cost": 1.1398246936054852
       },
-      "score": 1.0756352789716759
+      "score": 1.1754056198014955
+    },
+    {
+      "id": "pplx_flash12",
+      "name": "Perplexity Decider Flash v1.2",
+      "accuracy": 0.88,
+      "cost_regular": 3.31772e-05,
+      "cost_100": 0.0016571,
+      "time_regular": 0.41009635000955313,
+      "time_100": 2.757508550072089,
+      "native_100": true,
+      "workflow_calls": 1,
+      "source": "current_run/decision_pplx_flash12_scaling_20261028_v01/summary.json",
+      "metric_components": {
+        "accuracy": 0.9611650485436893,
+        "cost_regular": 2,
+        "cost_100": 0.9525132701707802,
+        "time_regular": 1.1988470107028917,
+        "time_100": 0.7161693418115489
+      },
+      "components": {
+        "accuracy": 0.9611650485436893,
+        "speed": 0.9575081762572203,
+        "cost": 1.47625663508539
+      },
+      "score": 1.1316432866287665
     },
     {
       "id": "span02",
@@ -4478,18 +4748,18 @@
       "workflow_calls": 1,
       "source": "current_run/decision_span02_scaling_20261015_v01/summary.json",
       "metric_components": {
-        "accuracy": 0.9197080291970803,
-        "cost_regular": 2.0,
-        "cost_100": 0.8424782996986422,
-        "time_regular": 0.8824244901432614,
-        "time_100": 0.6796272402676912
+        "accuracy": 0.9174757281553397,
+        "cost_regular": 2,
+        "cost_100": 0.9352984949040057,
+        "time_regular": 0.9274836080590313,
+        "time_100": 0.8557594242412382
       },
       "components": {
-        "accuracy": 0.9197080291970803,
-        "speed": 0.7810258652054762,
-        "cost": 1.421239149849321
+        "accuracy": 0.9174757281553397,
+        "speed": 0.8916215161501347,
+        "cost": 1.4676492474520029
       },
-      "score": 1.0406576814172925
+      "score": 1.0922488305858258
     },
     {
       "id": "d1_ultra",
@@ -4503,18 +4773,18 @@
       "workflow_calls": 1,
       "source": "current_run/decision_d1_ultra_scaling_20261015_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0583941605839415,
-        "cost_regular": 0.5166678719086056,
+        "accuracy": 1.0558252427184467,
+        "cost_regular": 0.5423728565928249,
         "cost_100": 0.5,
-        "time_regular": 1.0159453227376323,
-        "time_100": 1.3117657131324743
+        "time_regular": 1.0678223961921303,
+        "time_100": 1.6517228929309715
       },
       "components": {
-        "accuracy": 1.0583941605839415,
-        "speed": 1.1638555179350534,
-        "cost": 0.5083339359543029
+        "accuracy": 1.0558252427184467,
+        "speed": 1.3597726445615508,
+        "cost": 0.5211864282964125
       },
-      "score": 0.910194538157766
+      "score": 0.9789281051921367
     },
     {
       "id": "drex_max",
@@ -4528,18 +4798,18 @@
       "workflow_calls": 7,
       "source": "current_run/decision_drex_max_split_scaling_20261021_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0437956204379562,
-        "cost_regular": 1.0031507323348503,
-        "cost_100": 1.0242934157595847,
-        "time_regular": 0.8402441378070098,
+        "accuracy": 1.0412621359223302,
+        "cost_regular": 1.0530589530944952,
+        "cost_100": 1.1371451234325087,
+        "time_regular": 0.8831494063103055,
         "time_100": 0.5
       },
       "components": {
-        "accuracy": 1.0437956204379562,
-        "speed": 0.6701220689035049,
-        "cost": 1.0137220740472175
+        "accuracy": 1.0412621359223302,
+        "speed": 0.6915747031551527,
+        "cost": 1.095102038263502
       },
-      "score": 0.9092132544628928
+      "score": 0.9426462924469949
     },
     {
       "id": "clef",
@@ -4553,18 +4823,43 @@
       "workflow_calls": 2,
       "source": "data/exports/decision_clef_full_v01/summary.json",
       "metric_components": {
-        "accuracy": 0.9854014598540146,
+        "accuracy": 0.9830097087378641,
         "cost_regular": 0.5,
         "cost_100": 0.5,
-        "time_regular": 0.7296829908024774,
-        "time_100": 0.8856598590362262
+        "time_regular": 0.766942690970548,
+        "time_100": 1.1151874529689119
       },
       "components": {
-        "accuracy": 0.9854014598540146,
-        "speed": 0.8076714249193518,
+        "accuracy": 0.9830097087378641,
+        "speed": 0.94106507196973,
         "cost": 0.5
       },
-      "score": 0.7643576282577889
+      "score": 0.8080249269025314
+    },
+    {
+      "id": "morph",
+      "name": "Morph Reflex",
+      "accuracy": 0.9466666666666667,
+      "time_regular": 0.8260334499937017,
+      "time_100": 7.665306800015969,
+      "native_100": true,
+      "workflow_calls": 1,
+      "cost_regular": 0.00012597848,
+      "cost_100": 0.0037714168,
+      "source": "current_run/decision_morph_20261108_v01/summary.json",
+      "metric_components": {
+        "accuracy": 1.0339805825242718,
+        "cost_regular": 0.6011385754138325,
+        "cost_100": 0.5,
+        "time_regular": 0.5951850779322172,
+        "time_100": 0.5
+      },
+      "components": {
+        "accuracy": 1.0339805825242718,
+        "speed": 0.5475925389661086,
+        "cost": 0.5505692877069163
+      },
+      "score": 0.7107141363990989
     }
   ],
   "performance_ranking": [
@@ -4577,11 +4872,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.051094890510949,
+        "accuracy": 1.0477489768076398,
         "regular_speed": 1.0,
         "batch_speed": 0.9900185739520405
       },
-      "performance_score": 1.0230520887434846,
+      "performance_score": 1.02137913189183,
       "free": false
     },
     {
@@ -4593,11 +4888,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0145985401459854,
+        "accuracy": 1.011368804001819,
         "regular_speed": 0.9440993592134819,
         "batch_speed": 1.0
       },
-      "performance_score": 0.9933241098763632,
+      "performance_score": 0.9917092418042799,
       "free": false
     },
     {
@@ -4609,11 +4904,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.051094890510949,
+        "accuracy": 1.0477489768076398,
         "regular_speed": 0.6902103431084465,
         "batch_speed": 0.6235591685159205
       },
-      "performance_score": 0.8539898231615662,
+      "performance_score": 0.8523168663099117,
       "free": false
     },
     {
@@ -4625,11 +4920,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0218978102189782,
+        "accuracy": 1.0186448385629832,
         "regular_speed": 0.89369302414605,
         "batch_speed": 0.4044443551254371
       },
-      "performance_score": 0.8354832499273608,
+      "performance_score": 0.8338567640993633,
       "free": false
     },
     {
@@ -4641,11 +4936,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0437956204379562,
+        "accuracy": 1.0404729422464758,
         "regular_speed": 0.7272818233533096,
         "batch_speed": 0.3708964564980542
       },
-      "performance_score": 0.796442380181819,
+      "performance_score": 0.7947810410860788,
       "free": false
     },
     {
@@ -4657,11 +4952,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0583941605839415,
+        "accuracy": 1.055025011368804,
         "regular_speed": 0.6764925217467711,
         "batch_speed": 0.3341069447004774
       },
-      "performance_score": 0.781846946903783,
+      "performance_score": 0.7801623722962141,
       "free": false
     },
     {
@@ -4673,11 +4968,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0364963503649636,
+        "accuracy": 1.0331969076853116,
         "regular_speed": 0.5805163451278704,
         "batch_speed": 0.3617731500040129
       },
-      "performance_score": 0.7538205489654526,
+      "performance_score": 0.7521708276256267,
       "free": false
     },
     {
@@ -4689,12 +4984,29 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0072992700729928,
+        "accuracy": 1.004092769440655,
         "regular_speed": 0.6294487657805784,
         "batch_speed": 0.3401195557097414
       },
-      "performance_score": 0.7460417154090764,
+      "performance_score": 0.7444384650929075,
       "free": false
+    },
+    {
+      "id": "parallel",
+      "name": "Parallel Decisions Fast",
+      "accuracy": 0.9266666666666666,
+      "time_regular": 0.6365134500083514,
+      "time_100": 1.0683575499569997,
+      "native_100": true,
+      "workflow_calls": 1,
+      "free": true,
+      "live_web_retrieval": true,
+      "performance_components": {
+        "accuracy": 1.011368804001819,
+        "regular_speed": 0.48933475012069044,
+        "batch_speed": 0.3739075930124375
+      },
+      "performance_score": 0.7214949877841914
     },
     {
       "id": "mercury_paid",
@@ -4705,11 +5017,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0145985401459854,
+        "accuracy": 1.011368804001819,
         "regular_speed": 0.5295864646274362,
         "batch_speed": 0.3000602273118734
       },
-      "performance_score": 0.7147109430578201,
+      "performance_score": 0.7130960749857369,
       "free": false
     },
     {
@@ -4721,11 +5033,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 0.9635036496350365,
+        "accuracy": 0.9604365620736699,
         "regular_speed": 0.759499932152626,
         "batch_speed": 0.14486518998123996
       },
-      "performance_score": 0.7078431053509847,
+      "performance_score": 0.7063095615703014,
       "free": false
     },
     {
@@ -4737,11 +5049,11 @@
       "native_100": false,
       "workflow_calls": 7,
       "performance_components": {
-        "accuracy": 1.0437956204379562,
+        "accuracy": 1.0404729422464758,
         "regular_speed": 0.5594975073425281,
         "batch_speed": 0.06850130311190318
       },
-      "performance_score": 0.6788975128325858,
+      "performance_score": 0.6772361737368457,
       "free": false
     },
     {
@@ -4753,11 +5065,11 @@
       "native_100": false,
       "workflow_calls": 2,
       "performance_components": {
-        "accuracy": 0.9854014598540146,
+        "accuracy": 0.9822646657571623,
         "regular_speed": 0.48587761120208683,
         "batch_speed": 0.2255777129894886
       },
-      "performance_score": 0.6705645609749012,
+      "performance_score": 0.6689961639264751,
       "free": false
     },
     {
@@ -4769,11 +5081,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 0.7883211678832116,
+        "accuracy": 0.7858117326057299,
         "regular_speed": 0.6751162366728404,
         "batch_speed": 0.409361597274765
       },
-      "performance_score": 0.6652800424285071,
+      "performance_score": 0.6640253247897663,
       "free": false
     },
     {
@@ -4785,12 +5097,29 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 0.9197080291970803,
+        "accuracy": 0.9167803547066848,
         "regular_speed": 0.5875843465468533,
         "batch_speed": 0.1731011708171733
       },
-      "performance_score": 0.6500253939395467,
+      "performance_score": 0.6485615566943491,
       "free": false
+    },
+    {
+      "id": "morph",
+      "name": "Morph Reflex",
+      "accuracy": 0.9466666666666667,
+      "time_regular": 0.8260334499937017,
+      "time_100": 7.665306800015969,
+      "native_100": true,
+      "workflow_calls": 1,
+      "free": false,
+      "live_web_retrieval": false,
+      "performance_components": {
+        "accuracy": 1.0331969076853116,
+        "regular_speed": 0.37706481500315764,
+        "batch_speed": 0.05211363490111765
+      },
+      "performance_score": 0.6238930663187247
     }
   ]
 }
