@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-08",
+  "updated": "2026-11-11",
   "rows": [
     {
       "workload": "broader150",
@@ -1717,6 +1717,33 @@
       },
       "confident_errors": 2,
       "hidden_reason": "Uses live web retrieval. Select to include in charts."
+    },
+    {
+      "workload": "broader150",
+      "id": "gemini_decision1",
+      "name": "Gemini Decision 1",
+      "correct": 147,
+      "total": 150,
+      "packets": 50,
+      "seconds": 0.44617794995428994,
+      "cost": 0.104232,
+      "deployment": "API",
+      "open_weights": false,
+      "local_deployable": false,
+      "unknown_charges": 2,
+      "questions": 4,
+      "cost_basis": "Reported charges",
+      "date": "2026-11-11",
+      "source": "current_run/decision_gemini_decision1_20261111_v01/summary.json",
+      "model_id": "google/gemini-decision-1",
+      "provider": "Google AI Studio",
+      "diagnostics": {
+        "correct": 47,
+        "total": 50,
+        "accuracy": 0.94
+      },
+      "confident_errors": 0,
+      "hidden_reason": ""
     }
   ],
   "workloads": [
@@ -3871,6 +3898,97 @@
       "failed_attempts": 0,
       "unknown_charge_attempts": 0,
       "accounted_usd": 0
+    },
+    {
+      "id": "gemini_decision1",
+      "size": 1,
+      "seconds": 0.43281560007017106,
+      "cost": 0.15549200000000002,
+      "requests": 50,
+      "native": true,
+      "correct": 46,
+      "total": 50,
+      "source": "current_run/decision_gemini_decision1_20261111_v01/summary.json",
+      "fixed_ten_quality": null,
+      "failed_attempts": 4,
+      "unknown_charge_attempts": 4,
+      "accounted_usd": 0.0077746000000000004
+    },
+    {
+      "id": "gemini_decision1",
+      "size": 10,
+      "seconds": 0.44216664996929467,
+      "cost": 0.023188000000000004,
+      "requests": 10,
+      "native": true,
+      "correct": 93,
+      "total": 100,
+      "source": "current_run/decision_gemini_decision1_20261111_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 10,
+        "correct": 93,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.0023188
+    },
+    {
+      "id": "gemini_decision1",
+      "size": 25,
+      "seconds": 0.5852730000042357,
+      "cost": 0.014354,
+      "requests": 10,
+      "native": true,
+      "correct": 238,
+      "total": 250,
+      "source": "current_run/decision_gemini_decision1_20261111_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 25,
+        "correct": 93,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.0035885
+    },
+    {
+      "id": "gemini_decision1",
+      "size": 50,
+      "seconds": 0.6599974500131793,
+      "cost": 0.0114068,
+      "requests": 10,
+      "native": true,
+      "correct": 482,
+      "total": 500,
+      "source": "current_run/decision_gemini_decision1_20261111_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 50,
+        "correct": 93,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.0057034
+    },
+    {
+      "id": "gemini_decision1",
+      "size": 100,
+      "seconds": 0.8879560499917716,
+      "cost": 0.0099397,
+      "requests": 10,
+      "native": true,
+      "correct": 966,
+      "total": 1000,
+      "source": "current_run/decision_gemini_decision1_20261111_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 100,
+        "correct": 93,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.0099397
     }
   ],
   "models": {
@@ -4119,6 +4237,11 @@
     },
     "parallel": {
       "name": "Parallel Decisions Fast",
+      "open_weights": false,
+      "local_deployable": false
+    },
+    "gemini_decision1": {
+      "name": "Gemini Decision 1",
       "open_weights": false,
       "local_deployable": false
     }
@@ -4420,6 +4543,17 @@
       "locally_deployable": null,
       "official_source": "https://openrouter.ai/parallel/decisions-fast:free",
       "note": "This route uses live web retrieval."
+    },
+    {
+      "requested_model_id": "google/gemini-decision-1",
+      "display_name": "Gemini Decision 1",
+      "status": "evaluated",
+      "provider": "Google AI Studio",
+      "input_usd_per_million": 0.1,
+      "open_weights": null,
+      "locally_deployable": null,
+      "official_source": "https://openrouter.ai/google/gemini-decision-1",
+      "note": ""
     }
   ],
   "sources": {
@@ -4483,7 +4617,8 @@
     "current_run/decision_elephant_paid_scaling_20261029_v01/summary.json": "ad7e59e7c434ab202ae03d0fb2c10c6b4b49849f430c713f3e35c83fc22bcf95",
     "current_run/decision_elephant_paid_combined_20261029_v01/audit.json": "e5ba551875c119bdefe9a112cccfe390f57e31405bb7f5ce8aa7799cc726f846",
     "current_run/decision_morph_20261108_v01/summary.json": "d1586f27a20059a213d7fea37b2d247103bcdf08d3d0370dcd115b9b27f81d03",
-    "current_run/decision_parallel_20261108_v01/summary.json": "bbde1422f8c22fde7ad09caacc404e3738f91fdb74b7ad6397bd15c8ead7bd0b"
+    "current_run/decision_parallel_20261108_v01/summary.json": "bbde1422f8c22fde7ad09caacc404e3738f91fdb74b7ad6397bd15c8ead7bd0b",
+    "current_run/decision_gemini_decision1_20261111_v01/summary.json": "9d2787a9298728e03b8b3e11ba0720031fc32c5fdd1804161e9894ed19a342b3"
   },
   "power_ranking": [
     {
@@ -4498,18 +4633,18 @@
       "workflow_calls": 1,
       "source": "current_run/decision_elephant_paid_scaling_20261029_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0194174757281553,
-        "cost_regular": 1.940111953394596,
+        "accuracy": 1.0149524241051202,
+        "cost_regular": 1.9857474938579347,
         "cost_100": 2,
-        "time_regular": 1.4106666309329108,
-        "time_100": 1.9994496099931969
+        "time_regular": 1.4025133886968886,
+        "time_100": 1.93067275775642
       },
       "components": {
-        "accuracy": 1.0194174757281553,
-        "speed": 1.705058120463054,
-        "cost": 1.970055976697298
+        "accuracy": 1.0149524241051202,
+        "speed": 1.6665930732266543,
+        "cost": 1.9928737469289675
       },
-      "score": 1.5648438576295025
+      "score": 1.558139748086914
     },
     {
       "id": "pplx12",
@@ -4523,43 +4658,18 @@
       "workflow_calls": 1,
       "source": "current_run/decision_pplx12_scaling_20261028_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0485436893203883,
+        "accuracy": 1.0439510647938377,
         "cost_regular": 2,
         "cost_100": 2,
-        "time_regular": 1.0894755503750277,
+        "time_regular": 1.0831786990299603,
         "time_100": 2
       },
       "components": {
-        "accuracy": 1.0485436893203883,
-        "speed": 1.5447377751875138,
+        "accuracy": 1.0439510647938377,
+        "speed": 1.5415893495149802,
         "cost": 2
       },
-      "score": 1.531093821502634
-    },
-    {
-      "id": "d11",
-      "name": "Liquid d1.1",
-      "accuracy": 0.9533333333333334,
-      "cost_regular": 2.0078399999999997e-05,
-      "cost_100": 0.00016480799999999998,
-      "time_regular": 0.42826334992423654,
-      "time_100": 1.0770310499938205,
-      "native_100": true,
-      "workflow_calls": 1,
-      "source": "current_run/decision_d11_scaling_20261027_v01/summary.json",
-      "metric_components": {
-        "accuracy": 1.0412621359223302,
-        "cost_regular": 2,
-        "cost_100": 2,
-        "time_regular": 1.147991728444882,
-        "time_100": 1.833599025168473
-      },
-      "components": {
-        "accuracy": 1.0412621359223302,
-        "speed": 1.4907953768066775,
-        "cost": 2
-      },
-      "score": 1.510685837576336
+      "score": 1.5285134714362727
     },
     {
       "id": "jev114",
@@ -4573,18 +4683,43 @@
       "workflow_calls": 1,
       "source": "current_run/decision_jev114_scaling_20261014_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0485436893203883,
-        "cost_regular": 1.3410392353526168,
+        "accuracy": 1.0439510647938377,
+        "cost_regular": 1.372583317219016,
         "cost_100": 2,
-        "time_regular": 1.5784688845264785,
+        "time_regular": 1.5693457941411497,
         "time_100": 2
       },
       "components": {
-        "accuracy": 1.0485436893203883,
-        "speed": 1.7892344422632394,
-        "cost": 1.6705196176763084
+        "accuracy": 1.0439510647938377,
+        "speed": 1.7846728970705747,
+        "cost": 1.686291658609508
       },
-      "score": 1.5027659164199787
+      "score": 1.504971873491307
+    },
+    {
+      "id": "d11",
+      "name": "Liquid d1.1",
+      "accuracy": 0.9533333333333334,
+      "cost_regular": 2.0078399999999997e-05,
+      "cost_100": 0.00016480799999999998,
+      "time_regular": 0.42826334992423654,
+      "time_100": 1.0770310499938205,
+      "native_100": true,
+      "workflow_calls": 1,
+      "source": "current_run/decision_d11_scaling_20261027_v01/summary.json",
+      "metric_components": {
+        "accuracy": 1.0367014046216585,
+        "cost_regular": 2,
+        "cost_100": 2,
+        "time_regular": 1.1413566706348228,
+        "time_100": 1.7705270834775098
+      },
+      "components": {
+        "accuracy": 1.0367014046216585,
+        "speed": 1.4559418770561663,
+        "cost": 2
+      },
+      "score": 1.4975477605592749
     },
     {
       "id": "microsoft",
@@ -4598,18 +4733,18 @@
       "workflow_calls": 1,
       "source": "current_run/microsoft_scaling/summary.json",
       "metric_components": {
-        "accuracy": 1.0048543689320388,
+        "accuracy": 1.0004531037607614,
         "cost_regular": 2,
         "cost_100": 2,
-        "time_regular": 0.9935652911882381,
-        "time_100": 1.681447409011274
+        "time_regular": 0.9878227732050883,
+        "time_100": 1.623609162218011
       },
       "components": {
-        "accuracy": 1.0048543689320388,
-        "speed": 1.3375063500997562,
+        "accuracy": 1.0004531037607614,
+        "speed": 1.3057159677115497,
         "cost": 2
       },
-      "score": 1.4474535730105984
+      "score": 1.4353896904907704
     },
     {
       "id": "joey_paid",
@@ -4623,18 +4758,18 @@
       "workflow_calls": 1,
       "source": "current_run/decision_joey_paid_scaling_20261029_v01/summary.json",
       "metric_components": {
-        "accuracy": 0.7864077669902912,
+        "accuracy": 0.7829632985953784,
         "cost_regular": 2,
         "cost_100": 2,
-        "time_regular": 1.0656499730266924,
-        "time_100": 2
+        "time_regular": 1.059490826578923,
+        "time_100": 1.9541459138054262
       },
       "components": {
-        "accuracy": 0.7864077669902912,
-        "speed": 1.5328249865133463,
+        "accuracy": 0.7829632985953784,
+        "speed": 1.5068183701921747,
         "cost": 2
       },
-      "score": 1.439744251167879
+      "score": 1.4299272229291844
     },
     {
       "id": "mercury_paid",
@@ -4648,18 +4783,43 @@
       "workflow_calls": 1,
       "source": "current_run/decision_mercury_scaling_replication_20261013_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.012135922330097,
+        "accuracy": 1.0077027639329406,
         "cost_regular": 2,
         "cost_100": 2,
-        "time_regular": 0.8359357560807906,
-        "time_100": 1.4834063001994946
+        "time_regular": 0.8311042908971478,
+        "time_100": 1.4323802501275094
       },
       "components": {
-        "accuracy": 1.012135922330097,
-        "speed": 1.1596710281401426,
+        "accuracy": 1.0077027639329406,
+        "speed": 1.1317422705123286,
         "cost": 2
       },
-      "score": 1.3906023168234132
+      "score": 1.3798150114817564
+    },
+    {
+      "id": "gemini_decision1",
+      "name": "Gemini Decision 1",
+      "accuracy": 0.98,
+      "time_regular": 0.44617794995428994,
+      "time_100": 0.8879560499917716,
+      "native_100": true,
+      "workflow_calls": 1,
+      "cost_regular": 0.000104232,
+      "cost_100": 0.0009939699999999998,
+      "source": "current_run/decision_gemini_decision1_20261111_v01/summary.json",
+      "metric_components": {
+        "accuracy": 1.065700045310376,
+        "cost_regular": 0.7436475002878196,
+        "cost_100": 1.5512362105999178,
+        "time_regular": 1.095529779709014,
+        "time_100": 2
+      },
+      "components": {
+        "accuracy": 1.065700045310376,
+        "speed": 1.5477648898545069,
+        "cost": 1.1474418554438688
+      },
+      "score": 1.2536355968695838
     },
     {
       "id": "luna",
@@ -4673,18 +4833,18 @@
       "workflow_calls": 1,
       "source": "data/exports/decision_scaling_four_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.012135922330097,
-        "cost_regular": 0.5841962169834609,
-        "cost_100": 1.011930850108988,
-        "time_regular": 1.4902314624198678,
+        "accuracy": 1.0077027639329406,
+        "cost_regular": 0.5979377487811652,
+        "cost_100": 0.9885127941082188,
+        "time_regular": 1.481618358633032,
         "time_100": 2
       },
       "components": {
-        "accuracy": 1.012135922330097,
-        "speed": 1.745115731209934,
-        "cost": 0.7980635335462245
+        "accuracy": 1.0077027639329406,
+        "speed": 1.740809179316516,
+        "cost": 0.793225271444692
       },
-      "score": 1.1851050623620851
+      "score": 1.1805790715647162
     },
     {
       "id": "mammoth_paid",
@@ -4698,18 +4858,18 @@
       "workflow_calls": 1,
       "source": "current_run/decision_mammoth_paid_scaling_20261029_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0339805825242718,
-        "cost_regular": 0.6790391836881086,
-        "cost_100": 1.600610203522862,
-        "time_regular": 0.9163269877433778,
-        "time_100": 1.788496178806081
+        "accuracy": 1.0294517444494788,
+        "cost_regular": 0.6950116228502771,
+        "cost_100": 1.5635689576932048,
+        "time_regular": 0.9110308846566155,
+        "time_100": 1.7269756799643
       },
       "components": {
-        "accuracy": 1.0339805825242718,
-        "speed": 1.3524115832747294,
-        "cost": 1.1398246936054852
+        "accuracy": 1.0294517444494788,
+        "speed": 1.3190032823104576,
+        "cost": 1.129290290271741
       },
-      "score": 1.1754056198014955
+      "score": 1.159248439010559
     },
     {
       "id": "pplx_flash12",
@@ -4723,18 +4883,18 @@
       "workflow_calls": 1,
       "source": "current_run/decision_pplx_flash12_scaling_20261028_v01/summary.json",
       "metric_components": {
-        "accuracy": 0.9611650485436893,
+        "accuracy": 0.9569551427276847,
         "cost_regular": 2,
-        "cost_100": 0.9525132701707802,
-        "time_regular": 1.1988470107028917,
-        "time_100": 0.7161693418115489
+        "cost_100": 0.9304702530022328,
+        "time_regular": 1.1919180241742122,
+        "time_100": 0.6915346259616955
       },
       "components": {
-        "accuracy": 0.9611650485436893,
-        "speed": 0.9575081762572203,
-        "cost": 1.47625663508539
+        "accuracy": 0.9569551427276847,
+        "speed": 0.9417263250679538,
+        "cost": 1.4652351265011165
       },
-      "score": 1.1316432866287665
+      "score": 1.1213055314322518
     },
     {
       "id": "span02",
@@ -4748,18 +4908,18 @@
       "workflow_calls": 1,
       "source": "current_run/decision_span02_scaling_20261015_v01/summary.json",
       "metric_components": {
-        "accuracy": 0.9174757281553397,
+        "accuracy": 0.9134571816946081,
         "cost_regular": 2,
-        "cost_100": 0.9352984949040057,
-        "time_regular": 0.9274836080590313,
-        "time_100": 0.8557594242412382
+        "cost_100": 0.9136538612526666,
+        "time_regular": 0.92212302295648,
+        "time_100": 0.8263231037772935
       },
       "components": {
-        "accuracy": 0.9174757281553397,
-        "speed": 0.8916215161501347,
-        "cost": 1.4676492474520029
+        "accuracy": 0.9134571816946081,
+        "speed": 0.8742230633668867,
+        "cost": 1.4568269306263333
       },
-      "score": 1.0922488305858258
+      "score": 1.0815023918959428
     },
     {
       "id": "d1_ultra",
@@ -4773,18 +4933,18 @@
       "workflow_calls": 1,
       "source": "current_run/decision_d1_ultra_scaling_20261015_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0558252427184467,
-        "cost_regular": 0.5423728565928249,
+        "accuracy": 1.0512007249660174,
+        "cost_regular": 0.555130614411878,
         "cost_100": 0.5,
-        "time_regular": 1.0678223961921303,
-        "time_100": 1.6517228929309715
+        "time_regular": 1.0616506937712353,
+        "time_100": 1.5949071068389171
       },
       "components": {
-        "accuracy": 1.0558252427184467,
-        "speed": 1.3597726445615508,
-        "cost": 0.5211864282964125
+        "accuracy": 1.0512007249660174,
+        "speed": 1.3282789003050763,
+        "cost": 0.527565307205939
       },
-      "score": 0.9789281051921367
+      "score": 0.9690149774923442
     },
     {
       "id": "drex_max",
@@ -4798,18 +4958,18 @@
       "workflow_calls": 7,
       "source": "current_run/decision_drex_max_split_scaling_20261021_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0412621359223302,
-        "cost_regular": 1.0530589530944952,
-        "cost_100": 1.1371451234325087,
-        "time_regular": 0.8831494063103055,
+        "accuracy": 1.0367014046216585,
+        "cost_regular": 1.0778291290527124,
+        "cost_100": 1.1108293646248035,
+        "time_regular": 0.8780450599804535,
         "time_100": 0.5
       },
       "components": {
-        "accuracy": 1.0412621359223302,
-        "speed": 0.6915747031551527,
-        "cost": 1.095102038263502
+        "accuracy": 1.0367014046216585,
+        "speed": 0.6890225299902267,
+        "cost": 1.094329246838758
       },
-      "score": 0.9426462924469949
+      "score": 0.9400177271502144
     },
     {
       "id": "clef",
@@ -4823,18 +4983,18 @@
       "workflow_calls": 2,
       "source": "data/exports/decision_clef_full_v01/summary.json",
       "metric_components": {
-        "accuracy": 0.9830097087378641,
+        "accuracy": 0.978704123244223,
         "cost_regular": 0.5,
         "cost_100": 0.5,
-        "time_regular": 0.766942690970548,
-        "time_100": 1.1151874529689119
+        "time_regular": 0.7625099856073437,
+        "time_100": 1.0768273551270806
       },
       "components": {
-        "accuracy": 0.9830097087378641,
-        "speed": 0.94106507196973,
+        "accuracy": 0.978704123244223,
+        "speed": 0.9196686703672121,
         "cost": 0.5
       },
-      "score": 0.8080249269025314
+      "score": 0.7994575978704783
     },
     {
       "id": "morph",
@@ -4848,18 +5008,18 @@
       "cost_100": 0.0037714168,
       "source": "current_run/decision_morph_20261108_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0339805825242718,
-        "cost_regular": 0.6011385754138325,
+        "accuracy": 1.0294517444494788,
+        "cost_regular": 0.615278627349687,
         "cost_100": 0.5,
-        "time_regular": 0.5951850779322172,
+        "time_regular": 0.5917450815438161,
         "time_100": 0.5
       },
       "components": {
-        "accuracy": 1.0339805825242718,
-        "speed": 0.5475925389661086,
-        "cost": 0.5505692877069163
+        "accuracy": 1.0294517444494788,
+        "speed": 0.545872540771908,
+        "cost": 0.5576393136748434
       },
-      "score": 0.7107141363990989
+      "score": 0.7109878662987434
     }
   ],
   "performance_ranking": [
@@ -4872,11 +5032,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0477489768076398,
+        "accuracy": 1.0434782608695652,
         "regular_speed": 1.0,
         "batch_speed": 0.9900185739520405
       },
-      "performance_score": 1.02137913189183,
+      "performance_score": 1.0192437739227926,
       "free": false
     },
     {
@@ -4888,11 +5048,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.011368804001819,
+        "accuracy": 1.0072463768115942,
         "regular_speed": 0.9440993592134819,
         "batch_speed": 1.0
       },
-      "performance_score": 0.9917092418042799,
+      "performance_score": 0.9896480282091675,
       "free": false
     },
     {
@@ -4904,11 +5064,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0477489768076398,
+        "accuracy": 1.0434782608695652,
         "regular_speed": 0.6902103431084465,
         "batch_speed": 0.6235591685159205
       },
-      "performance_score": 0.8523168663099117,
+      "performance_score": 0.8501815083408744,
       "free": false
     },
     {
@@ -4920,12 +5080,29 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0186448385629832,
+        "accuracy": 1.0144927536231885,
         "regular_speed": 0.89369302414605,
         "batch_speed": 0.4044443551254371
       },
-      "performance_score": 0.8338567640993633,
+      "performance_score": 0.8317807216294659,
       "free": false
+    },
+    {
+      "id": "gemini_decision1",
+      "name": "Gemini Decision 1",
+      "accuracy": 0.98,
+      "time_regular": 0.44617794995428994,
+      "time_100": 0.8879560499917716,
+      "native_100": true,
+      "workflow_calls": 1,
+      "free": false,
+      "live_web_retrieval": false,
+      "performance_components": {
+        "accuracy": 1.0652173913043477,
+        "regular_speed": 0.6980805529278273,
+        "batch_speed": 0.4498724908567135
+      },
+      "performance_score": 0.819596956598309
     },
     {
       "id": "d11",
@@ -4936,11 +5113,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0404729422464758,
+        "accuracy": 1.036231884057971,
         "regular_speed": 0.7272818233533096,
         "batch_speed": 0.3708964564980542
       },
-      "performance_score": 0.7947810410860788,
+      "performance_score": 0.7926605119918264,
       "free": false
     },
     {
@@ -4952,11 +5129,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.055025011368804,
+        "accuracy": 1.0507246376811594,
         "regular_speed": 0.6764925217467711,
         "batch_speed": 0.3341069447004774
       },
-      "performance_score": 0.7801623722962141,
+      "performance_score": 0.7780121854523918,
       "free": false
     },
     {
@@ -4968,11 +5145,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0331969076853116,
+        "accuracy": 1.0289855072463767,
         "regular_speed": 0.5805163451278704,
         "batch_speed": 0.3617731500040129
       },
-      "performance_score": 0.7521708276256267,
+      "performance_score": 0.7500651274061592,
       "free": false
     },
     {
@@ -4984,11 +5161,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.004092769440655,
+        "accuracy": 1.0,
         "regular_speed": 0.6294487657805784,
         "batch_speed": 0.3401195557097414
       },
-      "performance_score": 0.7444384650929075,
+      "performance_score": 0.74239208037258,
       "free": false
     },
     {
@@ -5002,11 +5179,11 @@
       "free": true,
       "live_web_retrieval": true,
       "performance_components": {
-        "accuracy": 1.011368804001819,
+        "accuracy": 1.0072463768115942,
         "regular_speed": 0.48933475012069044,
         "batch_speed": 0.3739075930124375
       },
-      "performance_score": 0.7214949877841914
+      "performance_score": 0.7194337741890791
     },
     {
       "id": "mercury_paid",
@@ -5017,11 +5194,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.011368804001819,
+        "accuracy": 1.0072463768115942,
         "regular_speed": 0.5295864646274362,
         "batch_speed": 0.3000602273118734
       },
-      "performance_score": 0.7130960749857369,
+      "performance_score": 0.7110348613906246,
       "free": false
     },
     {
@@ -5033,11 +5210,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 0.9604365620736699,
+        "accuracy": 0.9565217391304347,
         "regular_speed": 0.759499932152626,
         "batch_speed": 0.14486518998123996
       },
-      "performance_score": 0.7063095615703014,
+      "performance_score": 0.7043521500986838,
       "free": false
     },
     {
@@ -5049,11 +5226,11 @@
       "native_100": false,
       "workflow_calls": 7,
       "performance_components": {
-        "accuracy": 1.0404729422464758,
+        "accuracy": 1.036231884057971,
         "regular_speed": 0.5594975073425281,
         "batch_speed": 0.06850130311190318
       },
-      "performance_score": 0.6772361737368457,
+      "performance_score": 0.6751156446425932,
       "free": false
     },
     {
@@ -5065,11 +5242,11 @@
       "native_100": false,
       "workflow_calls": 2,
       "performance_components": {
-        "accuracy": 0.9822646657571623,
+        "accuracy": 0.9782608695652174,
         "regular_speed": 0.48587761120208683,
         "batch_speed": 0.2255777129894886
       },
-      "performance_score": 0.6689961639264751,
+      "performance_score": 0.6669942658305026,
       "free": false
     },
     {
@@ -5081,11 +5258,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 0.7858117326057299,
+        "accuracy": 0.7826086956521738,
         "regular_speed": 0.6751162366728404,
         "batch_speed": 0.409361597274765
       },
-      "performance_score": 0.6640253247897663,
+      "performance_score": 0.6624238063129883,
       "free": false
     },
     {
@@ -5097,11 +5274,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 0.9167803547066848,
+        "accuracy": 0.9130434782608695,
         "regular_speed": 0.5875843465468533,
         "batch_speed": 0.1731011708171733
       },
-      "performance_score": 0.6485615566943491,
+      "performance_score": 0.6466931184714414,
       "free": false
     },
     {
@@ -5115,11 +5292,11 @@
       "free": false,
       "live_web_retrieval": false,
       "performance_components": {
-        "accuracy": 1.0331969076853116,
+        "accuracy": 1.0289855072463767,
         "regular_speed": 0.37706481500315764,
         "batch_speed": 0.05211363490111765
       },
-      "performance_score": 0.6238930663187247
+      "performance_score": 0.6217873660992572
     }
   ]
 }
