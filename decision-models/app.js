@@ -43,21 +43,79 @@ function scale(rows,key,target){
  $(target).querySelectorAll('.scale-series').forEach(el=>{el.addEventListener('mouseenter',()=>focus(el.dataset.scaleId));el.addEventListener('mouseleave',()=>focus(null));el.addEventListener('focus',()=>focus(el.dataset.scaleId));el.addEventListener('blur',()=>focus(null));});
 }
 function scaling(shown){const ids=new Set(shown.map(r=>r.id)),rr=data.scaling.filter(r=>ids.has(r.id));$('scaling-section').hidden=view!=='text'||!rr.length;if($('scaling-section').hidden)return;scale(rr,'seconds','scale-time');scale(rr,'cost','scale-cost');$('hundred').innerHTML=`<div class="table-wrap"><table><thead><tr><th>Model</th><th>Time</th><th>Cost / 1,000 questions</th><th>Quality on scaling workload</th><th>Workflow</th></tr></thead><tbody>${rr.filter(r=>r.size===100).map(r=>`<tr><td>${esc(data.models[r.id]?.name||r.id)}</td><td>${time(r.seconds)}</td><td>${money(r.cost)}</td><td>${r.correct}/${r.total}</td><td>${r.native?'Native 100':r.workflow_calls? r.workflow_calls+' sequential calls (≤16 each)':'2 × 50 questions'}</td></tr>`).join('')}</tbody></table></div>`;}
-function performanceRanking(){
- const rr=data.performance_ranking||[];$('performance-section').hidden=view!=='text'||$('workload').value!=='broader150'||!rr.length;if($('performance-section').hidden)return;
- const keys=['accuracy','time_regular','time_100'],labels=['Accuracy ↑','Regular packet ↓','100 questions ↓'];
- const heat=(value,values,higher)=>{const sorted=[...values].sort((a,b)=>a-b),first=sorted.indexOf(value),last=sorted.lastIndexOf(value);let t=sorted.length>1?(first+last)/2/(sorted.length-1):.5;if(!higher)t=1-t;const stops=[[252,230,230],[250,248,239],[218,241,226]],part=t<=.5?0:1,u=t<=.5?t*2:(t-.5)*2;return 'rgb('+stops[part].map((c,i)=>Math.round(c+(stops[part+1][i]-c)*u)).join(',')+')';};
- const format=(k,v)=>k==='accuracy'?(100*v).toFixed(1)+'%':k.startsWith('cost')?'$'+v.toFixed(6):v.toFixed(3)+'s';
- $('performance-results').innerHTML=`<div class="power-color-key"><span>Less favorable</span><i></i><span>More favorable</span></div><div class="table-wrap"><table><thead><tr><th>Rank / model</th>${labels.map(l=>`<th>${l}</th>`).join('')}</tr></thead><tbody>${rr.map((r,i)=>`<tr><td><div class="model-name"><b>#${i+1}</b>${data.models[r.id]?.icon?`<img src="${esc(data.models[r.id].icon)}" alt="">`:''}${esc(r.name)}${r.free?'<span class="performance-free">Free now</span>':''}${r.live_web_retrieval?'<span class="performance-free">Live web retrieval</span>':''}</div></td>${keys.map(k=>`<td class="power-heat" style="background:${heat(r[k],rr.map(o=>o[k]),k==='accuracy')}">${format(k,r[k])}${k==='time_100'&&!r.native_100?`<small>${r.workflow_calls} sequential calls</small>`:''}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="fine">Green indicates higher accuracy or faster completion within each column. Values are actual measurements, not ranking points. Color shows relative standing, not statistical significance.</p>`;
+let rankingSort = 'priceRank';
+
+function renderRankings() {
+ const section = $('rankings-section');
+ section.hidden = view !== 'text' || $('workload').value !== 'broader150';
+ if (section.hidden) return;
+
+ const paid = new Map(data.power_ranking.map((row, index) => [row.id, { ...row, priceRank: index + 1 }]));
+ const rows = data.performance_ranking.map((row, index) => {
+  const price = paid.get(row.id);
+  const regular = data.rows.find(result => result.id === row.id && result.workload === 'broader150');
+  const batch = data.scaling.find(result => result.id === row.id && result.size === 100);
+  return {
+   ...row,
+   priceRank: price?.priceRank,
+   costAssumption: price?.cost_assumption,
+   pureRank: index + 1,
+   costRegular: price ? price.cost_regular * 25000 : regular?.cost == null ? null : regular.cost * 25,
+   costBatch: price ? price.cost_100 * 1000 : batch?.cost == null ? null : batch.cost * 100,
+  };
+ });
+
+ const columns = [
+  ['priceRank', 'Price/Performance'],
+  ['pureRank', 'Pure Performance'],
+  ['accuracy', 'Accuracy'],
+  ['costRegular', 'Cost · regular packets'],
+  ['costBatch', 'Cost · 100-question batches'],
+  ['time_regular', 'Time · regular packet'],
+  ['time_100', 'Time · 100 questions'],
+ ];
+ const descending = rankingSort === 'accuracy';
+ rows.sort((a, b) => {
+  const left = a[rankingSort], right = b[rankingSort];
+  if (left == null || right == null) return Number(left == null) - Number(right == null) || a.pureRank - b.pureRank;
+  return (descending ? right - left : left - right) || a.pureRank - b.pureRank;
+ });
+ const dollars = new Intl.NumberFormat('en-US', {
+  style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2,
+ });
+ const format = (key, value) => {
+  if (value == null) return '—';
+  if (key.endsWith('Rank')) return '#' + value;
+  if (key === 'accuracy') return (value * 100).toFixed(1) + '%';
+  if (key.startsWith('cost')) return dollars.format(value);
+  return time(value);
+ };
+ const headers = columns.map(([key, label]) => {
+  const active = rankingSort === key;
+  return `<th scope="col"${active ? ' aria-sort="' + (descending ? 'descending' : 'ascending') + '"' : ''}><button type="button" data-ranking-sort="${key}">${label}${active ? (descending ? ' ↓' : ' ↑') : ''}</button></th>`;
+ }).join('');
+ const body = rows.map(row => {
+  const icon = data.models[row.id]?.icon;
+  const model = `${icon ? `<img src="${esc(icon)}" alt="">` : ''}${esc(row.name)}${row.live_web_retrieval ? '<span class="performance-free">Live web retrieval</span>' : ''}`;
+  const values = columns.map(([key]) => {
+   const detail = key === 'time_100' && !row.native_100 ? `<small>${row.workflow_calls} sequential calls</small>` : '';
+   const assumption = key.startsWith('cost') && row.costAssumption
+    ? `<small title="Based on ${esc(row.costAssumption)}">v1.2 assumed</small>` : '';
+   return `<td class="power-heat">${format(key, row[key])}${detail}${assumption}</td>`;
+  }).join('');
+  return `<tr><th scope="row"><div class="model-name">${model}</div></th>${values}</tr>`;
+ }).join('');
+ $('ranking-results').innerHTML = `<div class="table-wrap"><table><thead><tr><th scope="col">Model</th>${headers}</tr></thead><tbody>${body}</tbody></table></div>`;
 }
 
-function powerRanking(){
- const rr=data.power_ranking||[];$('power-section').hidden=view!=='text'||$('workload').value!=='broader150'||!rr.length;if($('power-section').hidden)return;
- const keys=['accuracy','cost_regular','cost_100','time_regular','time_100'],labels=['Accuracy','Cost / regular packet','Cost / 100 questions','Time / regular packet','Time / 100 questions'];
- const heat=(value,values,higher)=>{const sorted=[...values].sort((a,b)=>a-b),first=sorted.indexOf(value),last=sorted.lastIndexOf(value);let t=sorted.length>1?(first+last)/2/(sorted.length-1):.5;if(!higher)t=1-t;const stops=[[252,230,230],[250,248,239],[218,241,226]],part=t<=.5?0:1,u=t<=.5?t*2:(t-.5)*2;return 'rgb('+stops[part].map((c,i)=>Math.round(c+(stops[part+1][i]-c)*u)).join(',')+')';};
- const format=(k,v)=>k==='accuracy'?(100*v).toFixed(1)+'%':k.startsWith('cost')?'$'+v.toFixed(6):v.toFixed(3)+'s';
- $('power-results').innerHTML=`<div class="power-color-key"><span>Less favorable</span><i></i><span>More favorable</span></div><div class="table-wrap"><table><thead><tr><th>Rank / model</th>${labels.map(l=>`<th>${l}</th>`).join('')}</tr></thead><tbody>${rr.map((r,i)=>`<tr><td><div class="model-name"><b>#${i+1}</b>${data.models[r.id]?.icon?`<img src="${esc(data.models[r.id].icon)}" alt="">`:''}${esc(r.name)}</div></td>${keys.map(k=>`<td class="power-heat" style="background:${heat(r[k],rr.map(o=>o[k]),k==='accuracy')}">${format(k,r[k])}${k==='time_100'&&!r.native_100?`<small>${r.workflow_calls} sequential calls</small>`:''}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="fine">Green indicates higher accuracy or lower cost and time within each column. Values are actual measurements, not ranking points. Color shows relative standing, not statistical significance.</p>`;
-}
+$('ranking-results').addEventListener('click', event => {
+ const button = event.target.closest('[data-ranking-sort]');
+ if (!button) return;
+ rankingSort = button.dataset.rankingSort;
+ renderRankings();
+ $('ranking-results').querySelector(`[data-ranking-sort="${rankingSort}"]`).focus();
+});
+
 // Cost against completion time, both logarithmic, with accuracy as fill and a floor.
 // Position carries the two metrics the benchmark resolves sharply; accuracy — which at
 // n=150 cannot separate most of the field — gates rather than ranks.
@@ -137,7 +195,7 @@ function frontier(rows){
   +(missing?`${missing} selected model${missing===1?' has':'s have'} no cost or timing measurement in this workload and ${missing===1?'is':'are'} not plotted.`:'');
 }
 let frontierRows=[];
-function render(){const w=data.workloads.find(w=>w.id===$('workload').value);document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));$('view-label').textContent={image:'IMAGE INPUTS',text:'GENERAL TEXT',binary:'YES/NO · BOOLEAN OUTPUTS'}[view];$('workload-title').textContent=w.label;$('scope').textContent=w.note;$('timing').textContent=w.timing;const visible=allRows().filter(r=>selected.has(r.id)&&eligible(r)).sort((a,b)=>percent(b)-percent(a)||a.name.localeCompare(b.name));$('selected-count').textContent='('+selected.size+')';$('model-count').textContent=visible.length;$('filter-note').textContent=allRows().length+' saved measurements in this workload · '+(allRows().length-selected.size)+' deselected · '+allRows().filter(r=>selected.has(r.id)&&!eligible(r)).length+' excluded by availability/deployment filters';$('empty').hidden=visible.length!==0;$('overview').hidden=!visible.length;$('overview').innerHTML=bars(visible,'accuracy','Accuracy','Correct / scored findings · higher is better')+bars(visible,'cost','Measured cost','USD per 1,000 packets · lower is better')+bars(visible,'seconds','Completion time','Median seconds · lower is better');$('selection-summary').textContent=selected.size===allRows().length?'All '+allRows().length+' evaluated models selected':selected.size+' of '+allRows().length+' models selected';$('all-models').textContent='Show all '+allRows().length+' models';frontierRows=visible;frontier(visible);performanceRanking();powerRanking();picker();scaling(visible);save();}
+function render(){const w=data.workloads.find(w=>w.id===$('workload').value);document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));$('view-label').textContent={image:'IMAGE INPUTS',text:'GENERAL TEXT',binary:'YES/NO · BOOLEAN OUTPUTS'}[view];$('workload-title').textContent=w.label;$('scope').textContent=w.note;$('timing').textContent=w.timing;const visible=allRows().filter(r=>selected.has(r.id)&&eligible(r)).sort((a,b)=>percent(b)-percent(a)||a.name.localeCompare(b.name));$('selected-count').textContent='('+selected.size+')';$('model-count').textContent=visible.length;$('filter-note').textContent=allRows().length+' saved measurements in this workload · '+(allRows().length-selected.size)+' deselected · '+allRows().filter(r=>selected.has(r.id)&&!eligible(r)).length+' excluded by availability/deployment filters';$('empty').hidden=visible.length!==0;$('overview').hidden=!visible.length;$('overview').innerHTML=bars(visible,'accuracy','Accuracy','Correct / scored findings · higher is better')+bars(visible,'cost','Measured cost','USD per 1,000 packets · lower is better')+bars(visible,'seconds','Completion time','Median seconds · lower is better');$('selection-summary').textContent=selected.size===allRows().length?'All '+allRows().length+' evaluated models selected':selected.size+' of '+allRows().length+' models selected';$('all-models').textContent='Show all '+allRows().length+' models';frontierRows=visible;frontier(visible);renderRankings();picker();scaling(visible);save();}
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>chooseView(b.dataset.view));$('workload').onchange=()=>{recommended();render();};$('availability').onchange=render;$('deployment').onchange=render;$('acc-floor').oninput=()=>{frontier(frontierRows);save();};$('models-button').onclick=()=>{$('picker').hidden=!$('picker').hidden;$('models-button').setAttribute('aria-expanded',String(!$('picker').hidden));};$('model-search').oninput=picker;$('model-options').onchange=e=>{if(e.target.dataset.model){e.target.checked?selected.add(e.target.dataset.model):selected.delete(e.target.dataset.model);render();}};$('show-all').onclick=()=>{selected=new Set(allRows().map(r=>r.id));render();};$('all-models').onclick=()=>{selected=new Set(allRows().map(r=>r.id));$('availability').value='all';$('deployment').value='all';render();};$('clear').onclick=()=>{selected.clear();render();};$('reset').onclick=()=>{recommended();render();};document.querySelectorAll('[data-sort]').forEach(b=>b.onclick=()=>{if(sort===b.dataset.sort)direction*=-1;else{sort=b.dataset.sort;direction=sort==='accuracy'?-1:1;}render();});
 function restore(){const q=new URLSearchParams(location.search);$('availability').value=['all','open','local'].includes(q.get('availability'))?q.get('availability'):'all';$('deployment').value=['all','API','Local GPU'].includes(q.get('deployment'))?q.get('deployment'):'all';$('acc-floor').value=String(Math.min(100,Math.max(0,+q.get('floor')||0)));chooseView(['image','text','binary'].includes(q.get('view'))?q.get('view'):'text',q.get('workload'),q.has('models')?q.get('models'):undefined);}
 window.onpopstate=()=>{if(data)restore();};fetch('data.json').then(r=>{if(!r.ok)throw Error('Unable to load saved results');return r.json();}).then(d=>{data=d;$('entrant-status').innerHTML=data.candidates.map(c=>{const measured=data.rows.find(r=>r.model_id===c.requested_model_id&&!r.hidden_reason?.startsWith("Historical "));return `<article><h2>${esc(c.display_name)}</h2><p>${measured?measured.correct+'/'+measured.total+' primary findings correct · '+time(measured.seconds)+' median · '+money(measured.cost)+' per 1,000 packets. '+(measured.workload==='broader150_textstate'?'Select the separate Classify text-state workload; input formatting differs.':['nace-ai/drex-v2.0','nace-ai/drex-max'].includes(c.requested_model_id)?'Broader text benchmark; native requests are limited to 16 questions.':'Broader text benchmark.'):'Awaiting evaluation. No InsureBench score, price, or timing yet.'} ${esc(c.note||'')}</p><a href="${esc(c.official_source)}" target="_blank" rel="noopener">Model details ↗</a></article>`;}).join('');restore();}).catch(e=>{$('scope').textContent=e.message+'. Please refresh the preview.';});

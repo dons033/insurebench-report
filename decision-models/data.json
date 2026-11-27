@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-11",
+  "updated": "2026-11-27",
   "rows": [
     {
       "workload": "broader150",
@@ -1743,6 +1743,249 @@
         "accuracy": 0.94
       },
       "confident_errors": 0,
+      "hidden_reason": ""
+    },
+    {
+      "workload": "broader150",
+      "id": "pplx13",
+      "name": "Perplexity Decider v1.3",
+      "correct": 145,
+      "total": 150,
+      "packets": 50,
+      "seconds": 0.37198535000061383,
+      "cost": 0.0,
+      "deployment": "API",
+      "open_weights": false,
+      "local_deployable": false,
+      "unknown_charges": 0,
+      "questions": 4,
+      "cost_basis": "Free route",
+      "date": "2026-11-12",
+      "source": "current_run/decision_pplx13_20261112_v01/summary.json",
+      "model_id": "perplexity/pplx-decider-v1.3:free",
+      "provider": "Perplexity",
+      "diagnostics": {
+        "correct": 48,
+        "total": 50,
+        "accuracy": 0.96
+      },
+      "confident_errors": 0,
+      "hidden_reason": "Measured on the free route. Select to include in charts."
+    },
+    {
+      "workload": "broader150",
+      "id": "pplx_flash13",
+      "name": "Perplexity Decider Flash v1.3",
+      "correct": 134,
+      "total": 150,
+      "packets": 50,
+      "seconds": 0.2708154000029026,
+      "cost": 0.0,
+      "deployment": "API",
+      "open_weights": false,
+      "local_deployable": false,
+      "unknown_charges": 0,
+      "questions": 4,
+      "cost_basis": "Free route",
+      "date": "2026-11-12",
+      "source": "current_run/decision_pplx_flash13_20261112_v01/summary.json",
+      "model_id": "perplexity/pplx-decider-flash-v1.3:free",
+      "provider": "Perplexity",
+      "diagnostics": {
+        "correct": 47,
+        "total": 50,
+        "accuracy": 0.94
+      },
+      "confident_errors": 0,
+      "hidden_reason": "Measured on the free route. Select to include in charts."
+    },
+    {
+      "workload": "broader150",
+      "id": "lingdt",
+      "name": "LingDT Decision Fast 1.0",
+      "correct": 105,
+      "total": 150,
+      "packets": 50,
+      "seconds": 0.8714748000202235,
+      "cost": 0.0,
+      "deployment": "API",
+      "open_weights": false,
+      "local_deployable": false,
+      "unknown_charges": 0,
+      "questions": 4,
+      "cost_basis": "Free route",
+      "date": "2026-11-27",
+      "source": "current_run/decision_lingdt_20261127_v01/summary.json",
+      "model_id": "antdigital/lingdt-decision-fast-1.0:free",
+      "provider": "Ant Digital",
+      "diagnostics": {
+        "correct": 42,
+        "total": 50,
+        "accuracy": 0.84
+      },
+      "confident_errors": 33,
+      "hidden_reason": ""
+    },
+    {
+      "workload": "broader150",
+      "id": "groundhog",
+      "name": "Groundhog 1",
+      "correct": 139,
+      "total": 150,
+      "packets": 50,
+      "seconds": 0.43678424999234267,
+      "cost": 0.0389914,
+      "deployment": "API",
+      "open_weights": false,
+      "local_deployable": false,
+      "unknown_charges": 0,
+      "questions": 4,
+      "cost_basis": "Reported charges",
+      "date": "2026-11-27",
+      "source": "current_run/decision_groundhog_20261127_v01/summary.json",
+      "model_id": "baseten/groundhog-1",
+      "provider": "BaseTen",
+      "diagnostics": {
+        "correct": 47,
+        "total": 50,
+        "accuracy": 0.94
+      },
+      "confident_errors": 0,
+      "hidden_reason": ""
+    },
+    {
+      "workload": "broader150",
+      "id": "bison",
+      "name": "Bison 1",
+      "correct": 145,
+      "total": 150,
+      "packets": 50,
+      "seconds": 0.4549478499975521,
+      "cost": 0.111404,
+      "deployment": "API",
+      "open_weights": false,
+      "local_deployable": false,
+      "unknown_charges": 0,
+      "questions": 4,
+      "cost_basis": "Reported charges",
+      "date": "2026-11-27",
+      "source": "current_run/decision_bison_20261127_v01/summary.json",
+      "model_id": "baseten/bison-1",
+      "provider": "BaseTen",
+      "diagnostics": {
+        "correct": 46,
+        "total": 50,
+        "accuracy": 0.92
+      },
+      "confident_errors": 0,
+      "hidden_reason": ""
+    },
+    {
+      "workload": "broader150",
+      "id": "microsoft11",
+      "name": "Microsoft Decision 1.1",
+      "correct": 139,
+      "total": 150,
+      "packets": 50,
+      "seconds": 0.490308449981967,
+      "cost": 0.04400592,
+      "deployment": "API",
+      "open_weights": false,
+      "local_deployable": false,
+      "unknown_charges": 0,
+      "questions": 4,
+      "cost_basis": "Reported charges",
+      "date": "2026-11-27",
+      "source": "current_run/decision_microsoft11_20261127_v01/summary.json",
+      "model_id": "microsoft/microsoft-decision-1.1",
+      "provider": "Azure",
+      "diagnostics": {
+        "correct": 47,
+        "total": 50,
+        "accuracy": 0.94
+      },
+      "confident_errors": 0,
+      "hidden_reason": ""
+    },
+    {
+      "workload": "broader150",
+      "id": "d12_ultra",
+      "name": "Liquid d1.2-ultra",
+      "correct": 144,
+      "total": 150,
+      "packets": 50,
+      "seconds": 0.4621931999863591,
+      "cost": 0.042164639999999996,
+      "deployment": "API",
+      "open_weights": false,
+      "local_deployable": false,
+      "unknown_charges": 0,
+      "questions": 4,
+      "cost_basis": "Reported charges",
+      "date": "2026-11-27",
+      "source": "current_run/decision_d12_ultra_20261127_v01/summary.json",
+      "model_id": "liquid/d1.2-ultra",
+      "provider": "Liquid",
+      "diagnostics": {
+        "correct": 47,
+        "total": 50,
+        "accuracy": 0.94
+      },
+      "confident_errors": 2,
+      "hidden_reason": ""
+    },
+    {
+      "workload": "broader150",
+      "id": "d12",
+      "name": "Liquid d1.2",
+      "correct": 144,
+      "total": 150,
+      "packets": 50,
+      "seconds": 0.45586550000007264,
+      "cost": 0.020078399999999996,
+      "deployment": "API",
+      "open_weights": false,
+      "local_deployable": false,
+      "unknown_charges": 0,
+      "questions": 4,
+      "cost_basis": "Reported charges",
+      "date": "2026-11-27",
+      "source": "current_run/decision_d12_20261127_v01/summary.json",
+      "model_id": "liquid/d1.2",
+      "provider": "Liquid",
+      "diagnostics": {
+        "correct": 46,
+        "total": 50,
+        "accuracy": 0.92
+      },
+      "confident_errors": 1,
+      "hidden_reason": ""
+    },
+    {
+      "workload": "broader150",
+      "id": "heygen_turbo",
+      "name": "HeyGen Decision 1 Turbo",
+      "correct": 140,
+      "total": 150,
+      "packets": 50,
+      "seconds": 0.806426700000884,
+      "cost": 0.1849663200132119,
+      "deployment": "API",
+      "open_weights": false,
+      "local_deployable": false,
+      "unknown_charges": 0,
+      "questions": 4,
+      "cost_basis": "Reported charges",
+      "date": "2026-11-27",
+      "source": "current_run/decision_heygen_turbo_20261127_v01/summary.json",
+      "model_id": "heygen/heygen-decision-1-turbo",
+      "provider": "HeyGen",
+      "diagnostics": {
+        "correct": 45,
+        "total": 50,
+        "accuracy": 0.9
+      },
+      "confident_errors": 1,
       "hidden_reason": ""
     }
   ],
@@ -3989,6 +4232,860 @@
       "failed_attempts": 0,
       "unknown_charge_attempts": 0,
       "accounted_usd": 0.0099397
+    },
+    {
+      "id": "pplx13",
+      "size": 1,
+      "seconds": 0.4413021500004106,
+      "cost": 0.0,
+      "requests": 50,
+      "native": true,
+      "correct": 49,
+      "total": 50,
+      "source": "current_run/decision_pplx13_20261112_v01/summary.json",
+      "fixed_ten_quality": null,
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "pplx13",
+      "size": 10,
+      "seconds": 0.46668230000068434,
+      "cost": 0.0,
+      "requests": 10,
+      "native": true,
+      "correct": 96,
+      "total": 100,
+      "source": "current_run/decision_pplx13_20261112_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 10,
+        "correct": 96,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "pplx13",
+      "size": 25,
+      "seconds": 0.6216436500035343,
+      "cost": 0.0,
+      "requests": 10,
+      "native": true,
+      "correct": 247,
+      "total": 250,
+      "source": "current_run/decision_pplx13_20261112_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 25,
+        "correct": 98,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "pplx13",
+      "size": 50,
+      "seconds": 0.8965497000026517,
+      "cost": 0.0,
+      "requests": 10,
+      "native": true,
+      "correct": 495,
+      "total": 500,
+      "source": "current_run/decision_pplx13_20261112_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 50,
+        "correct": 98,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "pplx13",
+      "size": 100,
+      "seconds": 1.351987600002758,
+      "cost": 0.0,
+      "requests": 10,
+      "native": true,
+      "correct": 988,
+      "total": 1000,
+      "source": "current_run/decision_pplx13_20261112_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 100,
+        "correct": 98,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "pplx_flash13",
+      "size": 1,
+      "seconds": 0.2723812000003818,
+      "cost": 0.0,
+      "requests": 50,
+      "native": true,
+      "correct": 45,
+      "total": 50,
+      "source": "current_run/decision_pplx_flash13_20261112_v01/summary.json",
+      "fixed_ten_quality": null,
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "pplx_flash13",
+      "size": 10,
+      "seconds": 0.3337187500001164,
+      "cost": 0.0,
+      "requests": 10,
+      "native": true,
+      "correct": 93,
+      "total": 100,
+      "source": "current_run/decision_pplx_flash13_20261112_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 10,
+        "correct": 93,
+        "total": 100
+      },
+      "failed_attempts": 1,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "pplx_flash13",
+      "size": 25,
+      "seconds": 0.33461265000369167,
+      "cost": 0.0,
+      "requests": 10,
+      "native": true,
+      "correct": 234,
+      "total": 250,
+      "source": "current_run/decision_pplx_flash13_20261112_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 25,
+        "correct": 93,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "pplx_flash13",
+      "size": 50,
+      "seconds": 0.3919025999966834,
+      "cost": 0.0,
+      "requests": 10,
+      "native": true,
+      "correct": 475,
+      "total": 500,
+      "source": "current_run/decision_pplx_flash13_20261112_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 50,
+        "correct": 93,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "pplx_flash13",
+      "size": 100,
+      "seconds": 0.5570392000008724,
+      "cost": 0.0,
+      "requests": 10,
+      "native": true,
+      "correct": 947,
+      "total": 1000,
+      "source": "current_run/decision_pplx_flash13_20261112_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 100,
+        "correct": 93,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "lingdt",
+      "size": 1,
+      "seconds": 0.8890718999900855,
+      "cost": 0.0,
+      "requests": 50,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 41,
+      "total": 50,
+      "source": "current_run/decision_lingdt_20261127_v01/summary.json",
+      "fixed_ten_quality": null,
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "lingdt",
+      "size": 10,
+      "seconds": 1.110036099998979,
+      "cost": 0.0,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 78,
+      "total": 100,
+      "source": "current_run/decision_lingdt_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 10,
+        "correct": 78,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "lingdt",
+      "size": 25,
+      "seconds": 1.8005627999955323,
+      "cost": 0.0,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 199,
+      "total": 250,
+      "source": "current_run/decision_lingdt_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 25,
+        "correct": 78,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "lingdt",
+      "size": 50,
+      "seconds": 3.337323550018482,
+      "cost": 0.0,
+      "requests": 10,
+      "native": false,
+      "workflow_calls": 2,
+      "correct": 398,
+      "total": 500,
+      "source": "current_run/decision_lingdt_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 50,
+        "correct": 78,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0
+    },
+    {
+      "id": "lingdt",
+      "size": 100,
+      "seconds": 6.591302499989979,
+      "cost": 0.0,
+      "requests": 10,
+      "native": false,
+      "workflow_calls": 4,
+      "correct": 807,
+      "total": 1000,
+      "source": "current_run/decision_lingdt_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 100,
+        "correct": 78,
+        "total": 100
+      },
+      "failed_attempts": 2,
+      "unknown_charge_attempts": 1,
+      "accounted_usd": 0
+    },
+    {
+      "id": "groundhog",
+      "size": 1,
+      "seconds": 0.436313149984926,
+      "cost": 0.0589092,
+      "requests": 50,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 48,
+      "total": 50,
+      "source": "current_run/decision_groundhog_20261127_v01/summary.json",
+      "fixed_ten_quality": null,
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.00294546
+    },
+    {
+      "id": "groundhog",
+      "size": 10,
+      "seconds": 0.45542974999989383,
+      "cost": 0.008532999999999999,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 95,
+      "total": 100,
+      "source": "current_run/decision_groundhog_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 10,
+        "correct": 95,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.0008533
+    },
+    {
+      "id": "groundhog",
+      "size": 25,
+      "seconds": 0.53260085004149,
+      "cost": 0.00516978,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 236,
+      "total": 250,
+      "source": "current_run/decision_groundhog_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 25,
+        "correct": 95,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.001292445
+    },
+    {
+      "id": "groundhog",
+      "size": 50,
+      "seconds": 0.5840703999856487,
+      "cost": 0.00404782,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 479,
+      "total": 500,
+      "source": "current_run/decision_groundhog_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 50,
+        "correct": 95,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.00202391
+    },
+    {
+      "id": "groundhog",
+      "size": 100,
+      "seconds": 0.7204845499945804,
+      "cost": 0.003489115,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 954,
+      "total": 1000,
+      "source": "current_run/decision_groundhog_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 100,
+        "correct": 95,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.003489115
+    },
+    {
+      "id": "bison",
+      "size": 1,
+      "seconds": 0.45036534999962896,
+      "cost": 0.16831200000000002,
+      "requests": 50,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 44,
+      "total": 50,
+      "source": "current_run/decision_bison_20261127_v01/summary.json",
+      "fixed_ten_quality": null,
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.0084156
+    },
+    {
+      "id": "bison",
+      "size": 10,
+      "seconds": 0.47179189999587834,
+      "cost": 0.024380000000000002,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 92,
+      "total": 100,
+      "source": "current_run/decision_bison_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 10,
+        "correct": 92,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.002438
+    },
+    {
+      "id": "bison",
+      "size": 25,
+      "seconds": 0.59707695004181,
+      "cost": 0.0147708,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 239,
+      "total": 250,
+      "source": "current_run/decision_bison_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 25,
+        "correct": 92,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.0036927
+    },
+    {
+      "id": "bison",
+      "size": 50,
+      "seconds": 0.655883149971487,
+      "cost": 0.0115652,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 480,
+      "total": 500,
+      "source": "current_run/decision_bison_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 50,
+        "correct": 92,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.0057826
+    },
+    {
+      "id": "bison",
+      "size": 100,
+      "seconds": 0.8926504499977455,
+      "cost": 0.009968900000000001,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 966,
+      "total": 1000,
+      "source": "current_run/decision_bison_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 100,
+        "correct": 92,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.009968900000000001
+    },
+    {
+      "id": "microsoft11",
+      "size": 1,
+      "seconds": 0.45975489998818375,
+      "cost": 0.08066184,
+      "requests": 50,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 48,
+      "total": 50,
+      "source": "current_run/decision_microsoft11_20261127_v01/summary.json",
+      "fixed_ten_quality": null,
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.004033092
+    },
+    {
+      "id": "microsoft11",
+      "size": 10,
+      "seconds": 0.4787717500003055,
+      "cost": 0.01055628,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 94,
+      "total": 100,
+      "source": "current_run/decision_microsoft11_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 10,
+        "correct": 94,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.001055628
+    },
+    {
+      "id": "microsoft11",
+      "size": 25,
+      "seconds": 0.512554499990074,
+      "cost": 0.005876808,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 237,
+      "total": 250,
+      "source": "current_run/decision_microsoft11_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 25,
+        "correct": 94,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.001469202
+    },
+    {
+      "id": "microsoft11",
+      "size": 50,
+      "seconds": 0.5576525499927811,
+      "cost": 0.00431592,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 481,
+      "total": 500,
+      "source": "current_run/decision_microsoft11_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 50,
+        "correct": 94,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.00215796
+    },
+    {
+      "id": "microsoft11",
+      "size": 100,
+      "seconds": 0.6544704500120133,
+      "cost": 0.003538206,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 961,
+      "total": 1000,
+      "source": "current_run/decision_microsoft11_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 100,
+        "correct": 94,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.003538206
+    },
+    {
+      "id": "d12_ultra",
+      "size": 1,
+      "seconds": 0.453917700011516,
+      "cost": 0.07605780000000001,
+      "requests": 50,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 49,
+      "total": 50,
+      "source": "current_run/decision_d12_ultra_20261127_v01/summary.json",
+      "fixed_ten_quality": null,
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.00380289
+    },
+    {
+      "id": "d12_ultra",
+      "size": 10,
+      "seconds": 0.4961365500057582,
+      "cost": 0.01007034,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 98,
+      "total": 100,
+      "source": "current_run/decision_d12_ultra_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 10,
+        "correct": 98,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.001007034
+    },
+    {
+      "id": "d12_ultra",
+      "size": 25,
+      "seconds": 0.5926296499965247,
+      "cost": 0.005662776,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 247,
+      "total": 250,
+      "source": "current_run/decision_d12_ultra_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 25,
+        "correct": 99,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.001415694
+    },
+    {
+      "id": "d12_ultra",
+      "size": 50,
+      "seconds": 0.589644199993927,
+      "cost": 0.00419328,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 495,
+      "total": 500,
+      "source": "current_run/decision_d12_ultra_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 50,
+        "correct": 99,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.00209664
+    },
+    {
+      "id": "d12_ultra",
+      "size": 100,
+      "seconds": 0.8105931500031147,
+      "cost": 0.003460968,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 978,
+      "total": 1000,
+      "source": "current_run/decision_d12_ultra_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 100,
+        "correct": 98,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.003460968
+    },
+    {
+      "id": "d12",
+      "size": 1,
+      "seconds": 0.4687305499683134,
+      "cost": 0.036218,
+      "requests": 50,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 47,
+      "total": 50,
+      "source": "current_run/decision_d12_20261127_v01/summary.json",
+      "fixed_ten_quality": null,
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.0018109
+    },
+    {
+      "id": "d12",
+      "size": 10,
+      "seconds": 0.49844180000945926,
+      "cost": 0.0047954,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 96,
+      "total": 100,
+      "source": "current_run/decision_d12_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 10,
+        "correct": 96,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.00047954
+    },
+    {
+      "id": "d12",
+      "size": 25,
+      "seconds": 0.5569102000154089,
+      "cost": 0.0026965599999999998,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 245,
+      "total": 250,
+      "source": "current_run/decision_d12_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 25,
+        "correct": 97,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.0006741399999999999
+    },
+    {
+      "id": "d12",
+      "size": 50,
+      "seconds": 0.6124229000124615,
+      "cost": 0.0019968,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 493,
+      "total": 500,
+      "source": "current_run/decision_d12_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 50,
+        "correct": 98,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.0009984
+    },
+    {
+      "id": "d12",
+      "size": 100,
+      "seconds": 0.7613768999872264,
+      "cost": 0.00164808,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 985,
+      "total": 1000,
+      "source": "current_run/decision_d12_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 100,
+        "correct": 99,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.00164808
+    },
+    {
+      "id": "heygen_turbo",
+      "size": 1,
+      "seconds": 0.6353947499883361,
+      "cost": 0.07073304000505236,
+      "requests": 50,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 48,
+      "total": 50,
+      "source": "current_run/decision_heygen_turbo_20261127_v01/summary.json",
+      "fixed_ten_quality": null,
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.003536652000252618
+    },
+    {
+      "id": "heygen_turbo",
+      "size": 10,
+      "seconds": 0.9684079500148073,
+      "cost": 0.07072002000505143,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 97,
+      "total": 100,
+      "source": "current_run/decision_heygen_turbo_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 10,
+        "correct": 97,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.007072002000505143
+    },
+    {
+      "id": "heygen_turbo",
+      "size": 25,
+      "seconds": 0.8254159500065725,
+      "cost": 0.07071338400505095,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 243,
+      "total": 250,
+      "source": "current_run/decision_heygen_turbo_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 25,
+        "correct": 97,
+        "total": 100
+      },
+      "failed_attempts": 1,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.017678346001262737
+    },
+    {
+      "id": "heygen_turbo",
+      "size": 50,
+      "seconds": 1.15324210000108,
+      "cost": 0.07071010800505072,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 489,
+      "total": 500,
+      "source": "current_run/decision_heygen_turbo_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 50,
+        "correct": 97,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.03535505400252536
+    },
+    {
+      "id": "heygen_turbo",
+      "size": 100,
+      "seconds": 1.4644155999994837,
+      "cost": 0.0707112000050508,
+      "requests": 10,
+      "native": true,
+      "workflow_calls": 1,
+      "correct": 982,
+      "total": 1000,
+      "source": "current_run/decision_heygen_turbo_20261127_v01/summary.json",
+      "fixed_ten_quality": {
+        "size": 100,
+        "correct": 97,
+        "total": 100
+      },
+      "failed_attempts": 0,
+      "unknown_charge_attempts": 0,
+      "accounted_usd": 0.0707112000050508
     }
   ],
   "models": {
@@ -4242,6 +5339,51 @@
     },
     "gemini_decision1": {
       "name": "Gemini Decision 1",
+      "open_weights": false,
+      "local_deployable": false
+    },
+    "pplx13": {
+      "name": "Perplexity Decider v1.3",
+      "open_weights": false,
+      "local_deployable": false
+    },
+    "pplx_flash13": {
+      "name": "Perplexity Decider Flash v1.3",
+      "open_weights": false,
+      "local_deployable": false
+    },
+    "lingdt": {
+      "name": "LingDT Decision Fast 1.0",
+      "open_weights": false,
+      "local_deployable": false
+    },
+    "groundhog": {
+      "name": "Groundhog 1",
+      "open_weights": false,
+      "local_deployable": false
+    },
+    "bison": {
+      "name": "Bison 1",
+      "open_weights": false,
+      "local_deployable": false
+    },
+    "microsoft11": {
+      "name": "Microsoft Decision 1.1",
+      "open_weights": false,
+      "local_deployable": false
+    },
+    "d12_ultra": {
+      "name": "Liquid d1.2-ultra",
+      "open_weights": false,
+      "local_deployable": false
+    },
+    "d12": {
+      "name": "Liquid d1.2",
+      "open_weights": false,
+      "local_deployable": false
+    },
+    "heygen_turbo": {
+      "name": "HeyGen Decision 1 Turbo",
       "open_weights": false,
       "local_deployable": false
     }
@@ -4554,6 +5696,105 @@
       "locally_deployable": null,
       "official_source": "https://openrouter.ai/google/gemini-decision-1",
       "note": ""
+    },
+    {
+      "requested_model_id": "perplexity/pplx-decider-v1.3:free",
+      "display_name": "Perplexity Decider v1.3",
+      "status": "evaluated",
+      "provider": "Perplexity",
+      "input_usd_per_million": 0,
+      "open_weights": null,
+      "locally_deployable": null,
+      "official_source": "https://openrouter.ai/perplexity/pplx-decider-v1.3:free",
+      "note": "Benchmarked on the free route. Ranking costs use v1.2 measurements."
+    },
+    {
+      "requested_model_id": "perplexity/pplx-decider-flash-v1.3:free",
+      "display_name": "Perplexity Decider Flash v1.3",
+      "status": "evaluated",
+      "provider": "Perplexity",
+      "input_usd_per_million": 0,
+      "open_weights": null,
+      "locally_deployable": null,
+      "official_source": "https://openrouter.ai/perplexity/pplx-decider-flash-v1.3:free",
+      "note": "Benchmarked on the free route. Ranking costs use v1.2 measurements."
+    },
+    {
+      "requested_model_id": "antdigital/lingdt-decision-fast-1.0:free",
+      "display_name": "LingDT Decision Fast 1.0",
+      "status": "evaluated",
+      "provider": "Ant Digital",
+      "input_usd_per_million": 0,
+      "open_weights": null,
+      "locally_deployable": null,
+      "official_source": "https://openrouter.ai/antdigital/lingdt-decision-fast-1.0:free",
+      "note": ""
+    },
+    {
+      "requested_model_id": "baseten/groundhog-1",
+      "display_name": "Groundhog 1",
+      "status": "evaluated",
+      "provider": "BaseTen",
+      "input_usd_per_million": 0.035,
+      "open_weights": null,
+      "locally_deployable": null,
+      "official_source": "https://openrouter.ai/baseten/groundhog-1",
+      "note": ""
+    },
+    {
+      "requested_model_id": "baseten/bison-1",
+      "display_name": "Bison 1",
+      "status": "evaluated",
+      "provider": "BaseTen",
+      "input_usd_per_million": 0.1,
+      "open_weights": null,
+      "locally_deployable": null,
+      "official_source": "https://openrouter.ai/baseten/bison-1",
+      "note": ""
+    },
+    {
+      "requested_model_id": "microsoft/microsoft-decision-1.1",
+      "display_name": "Microsoft Decision 1.1",
+      "status": "evaluated",
+      "provider": "Azure",
+      "input_usd_per_million": 0.042,
+      "open_weights": null,
+      "locally_deployable": null,
+      "official_source": "https://openrouter.ai/microsoft/microsoft-decision-1.1",
+      "note": ""
+    },
+    {
+      "requested_model_id": "liquid/d1.2-ultra",
+      "display_name": "Liquid d1.2-ultra",
+      "status": "evaluated",
+      "provider": "Liquid",
+      "input_usd_per_million": 0.042,
+      "open_weights": null,
+      "locally_deployable": null,
+      "official_source": "https://openrouter.ai/liquid/d1.2-ultra",
+      "note": ""
+    },
+    {
+      "requested_model_id": "liquid/d1.2",
+      "display_name": "Liquid d1.2",
+      "status": "evaluated",
+      "provider": "Liquid",
+      "input_usd_per_million": 0.02,
+      "open_weights": null,
+      "locally_deployable": null,
+      "official_source": "https://openrouter.ai/liquid/d1.2",
+      "note": ""
+    },
+    {
+      "requested_model_id": "heygen/heygen-decision-1-turbo",
+      "display_name": "HeyGen Decision 1 Turbo",
+      "status": "evaluated",
+      "provider": "HeyGen",
+      "input_usd_per_million": 0.042000000003,
+      "open_weights": null,
+      "locally_deployable": null,
+      "official_source": "https://openrouter.ai/heygen/heygen-decision-1-turbo",
+      "note": ""
     }
   ],
   "sources": {
@@ -4618,34 +5859,18 @@
     "current_run/decision_elephant_paid_combined_20261029_v01/audit.json": "e5ba551875c119bdefe9a112cccfe390f57e31405bb7f5ce8aa7799cc726f846",
     "current_run/decision_morph_20261108_v01/summary.json": "d1586f27a20059a213d7fea37b2d247103bcdf08d3d0370dcd115b9b27f81d03",
     "current_run/decision_parallel_20261108_v01/summary.json": "bbde1422f8c22fde7ad09caacc404e3738f91fdb74b7ad6397bd15c8ead7bd0b",
-    "current_run/decision_gemini_decision1_20261111_v01/summary.json": "9d2787a9298728e03b8b3e11ba0720031fc32c5fdd1804161e9894ed19a342b3"
+    "current_run/decision_gemini_decision1_20261111_v01/summary.json": "9d2787a9298728e03b8b3e11ba0720031fc32c5fdd1804161e9894ed19a342b3",
+    "current_run/decision_pplx13_20261112_v01/summary.json": "d369d119c4980d8553254cd3d0e1ec1f027def38eeb7786df624f93e5194069e",
+    "current_run/decision_pplx_flash13_20261112_v01/summary.json": "cfeb312f94cb1c2e74d1341af807395ba692d6ef234a8112aee25a1de1d2d1e3",
+    "current_run/decision_lingdt_20261127_v01/summary.json": "d00a7c512fdc6b51504d311e1070bc37c36c6bc9a6d58f2369cd25c2a2554b10",
+    "current_run/decision_groundhog_20261127_v01/summary.json": "27ef63b5dac44901825606fa37f7373a333395ec90ab95446196b1b657beaf61",
+    "current_run/decision_bison_20261127_v01/summary.json": "d2611be49d9a58094e7d7f35bf75263f4be7bd42ed962fe494aa1535ba65e65d",
+    "current_run/decision_microsoft11_20261127_v01/summary.json": "89637c2bf68f487400a8e42bbb056e0b257035aeda81dc9f5de15d3762faccd0",
+    "current_run/decision_d12_ultra_20261127_v01/summary.json": "09672a86b049c5e0670b8d65c93fb40251885dcda46fe3af6aa91b8e1201a81d",
+    "current_run/decision_d12_20261127_v01/summary.json": "4091ddf6ca3f304c057d6dfc644b7e2b47fd5b909e2b09e6ca1bdd8da47591b3",
+    "current_run/decision_heygen_turbo_20261127_v01/summary.json": "cf427ea5658e380ad54eb2963995ed108666de39899d9fd1d50fe5be4656f8b1"
   },
   "power_ranking": [
-    {
-      "id": "elephant_paid",
-      "name": "Elephant 1",
-      "accuracy": 0.9333333333333333,
-      "cost_regular": 3.90341e-05,
-      "cost_100": 0.0003451455,
-      "time_regular": 0.34851804992649704,
-      "time_100": 0.9876933499472216,
-      "native_100": true,
-      "workflow_calls": 1,
-      "source": "current_run/decision_elephant_paid_scaling_20261029_v01/summary.json",
-      "metric_components": {
-        "accuracy": 1.0149524241051202,
-        "cost_regular": 1.9857474938579347,
-        "cost_100": 2,
-        "time_regular": 1.4025133886968886,
-        "time_100": 1.93067275775642
-      },
-      "components": {
-        "accuracy": 1.0149524241051202,
-        "speed": 1.6665930732266543,
-        "cost": 1.9928737469289675
-      },
-      "score": 1.558139748086914
-    },
     {
       "id": "pplx12",
       "name": "Perplexity Decider v1.2",
@@ -4658,18 +5883,68 @@
       "workflow_calls": 1,
       "source": "current_run/decision_pplx12_scaling_20261028_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0439510647938377,
+        "accuracy": 1.0356607731495355,
         "cost_regular": 2,
         "cost_100": 2,
-        "time_regular": 1.0831786990299603,
+        "time_regular": 1.0683054211747236,
         "time_100": 2
       },
       "components": {
-        "accuracy": 1.0439510647938377,
-        "speed": 1.5415893495149802,
+        "accuracy": 1.0356607731495355,
+        "speed": 1.5341527105873618,
         "cost": 2
       },
-      "score": 1.5285134714362727
+      "score": 1.5232711612456324
+    },
+    {
+      "id": "d12",
+      "name": "Liquid d1.2",
+      "accuracy": 0.96,
+      "time_regular": 0.45586550000007264,
+      "time_100": 0.7613768999872264,
+      "native_100": true,
+      "workflow_calls": 1,
+      "cost_regular": 2.0078399999999997e-05,
+      "cost_100": 0.000164808,
+      "source": "current_run/decision_d12_20261127_v01/summary.json",
+      "metric_components": {
+        "accuracy": 1.0356607731495355,
+        "cost_regular": 2,
+        "cost_100": 2,
+        "time_regular": 1.0575255932169991,
+        "time_100": 2
+      },
+      "components": {
+        "accuracy": 1.0356607731495355,
+        "speed": 1.5287627966084996,
+        "cost": 2
+      },
+      "score": 1.5214745232526783
+    },
+    {
+      "id": "groundhog",
+      "name": "Groundhog 1",
+      "accuracy": 0.9266666666666666,
+      "time_regular": 0.43678424999234267,
+      "time_100": 0.7204845499945804,
+      "native_100": true,
+      "workflow_calls": 1,
+      "cost_regular": 3.89914e-05,
+      "cost_100": 0.0003489115,
+      "source": "current_run/decision_groundhog_20261127_v01/summary.json",
+      "metric_components": {
+        "accuracy": 0.9997003296373989,
+        "cost_regular": 1.8546069774501686,
+        "cost_100": 2,
+        "time_regular": 1.1037243978536138,
+        "time_100": 2
+      },
+      "components": {
+        "accuracy": 0.9997003296373989,
+        "speed": 1.5518621989268069,
+        "cost": 1.9273034887250842
+      },
+      "score": 1.4929553390964299
     },
     {
       "id": "jev114",
@@ -4683,18 +5958,68 @@
       "workflow_calls": 1,
       "source": "current_run/decision_jev114_scaling_20261014_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0439510647938377,
-        "cost_regular": 1.372583317219016,
+        "accuracy": 1.0356607731495355,
+        "cost_regular": 1.2805343737967476,
         "cost_100": 2,
-        "time_regular": 1.5693457941411497,
+        "time_regular": 1.5477968880667299,
         "time_100": 2
       },
       "components": {
-        "accuracy": 1.0439510647938377,
-        "speed": 1.7846728970705747,
-        "cost": 1.686291658609508
+        "accuracy": 1.0356607731495355,
+        "speed": 1.773898444033365,
+        "cost": 1.6402671868983738
       },
-      "score": 1.504971873491307
+      "score": 1.4832754680270914
+    },
+    {
+      "id": "elephant_paid",
+      "name": "Elephant 1",
+      "accuracy": 0.9333333333333333,
+      "cost_regular": 3.90341e-05,
+      "cost_100": 0.0003451455,
+      "time_regular": 0.34851804992649704,
+      "time_100": 0.9876933499472216,
+      "native_100": true,
+      "workflow_calls": 1,
+      "source": "current_run/decision_elephant_paid_scaling_20261029_v01/summary.json",
+      "metric_components": {
+        "accuracy": 1.0068924183398262,
+        "cost_regular": 1.8525781944645963,
+        "cost_100": 2,
+        "time_regular": 1.3832552816602013,
+        "time_100": 1.591402340032041
+      },
+      "components": {
+        "accuracy": 1.0068924183398262,
+        "speed": 1.4873288108461211,
+        "cost": 1.9262890972322981
+      },
+      "score": 1.473503442139415
+    },
+    {
+      "id": "d12_ultra",
+      "name": "Liquid d1.2-ultra",
+      "accuracy": 0.96,
+      "time_regular": 0.4621931999863591,
+      "time_100": 0.8105931500031147,
+      "native_100": true,
+      "workflow_calls": 1,
+      "cost_regular": 4.2164639999999995e-05,
+      "cost_100": 0.0003460968,
+      "source": "current_run/decision_d12_ultra_20261127_v01/summary.json",
+      "metric_components": {
+        "accuracy": 1.0356607731495355,
+        "cost_regular": 1.7150323707388586,
+        "cost_100": 2,
+        "time_regular": 1.0430474384499142,
+        "time_100": 1.9390954738934745
+      },
+      "components": {
+        "accuracy": 1.0356607731495355,
+        "speed": 1.4910714561716945,
+        "cost": 1.8575161853694293
+      },
+      "score": 1.4614161382302198
     },
     {
       "id": "d11",
@@ -4708,18 +6033,97 @@
       "workflow_calls": 1,
       "source": "current_run/decision_d11_scaling_20261027_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0367014046216585,
+        "accuracy": 1.0284686844471083,
         "cost_regular": 2,
         "cost_100": 2,
-        "time_regular": 1.1413566706348228,
-        "time_100": 1.7705270834775098
+        "time_regular": 1.1256845429337499,
+        "time_100": 1.4593985088443944
       },
       "components": {
-        "accuracy": 1.0367014046216585,
-        "speed": 1.4559418770561663,
+        "accuracy": 1.0284686844471083,
+        "speed": 1.2925415258890722,
         "cost": 2
       },
-      "score": 1.4975477605592749
+      "score": 1.4403367367787268
+    },
+    {
+      "id": "microsoft11",
+      "name": "Microsoft Decision 1.1",
+      "accuracy": 0.9266666666666666,
+      "time_regular": 0.490308449981967,
+      "time_100": 0.6544704500120133,
+      "native_100": true,
+      "workflow_calls": 1,
+      "cost_regular": 4.400592e-05,
+      "cost_100": 0.0003538206,
+      "source": "current_run/decision_microsoft11_20261127_v01/summary.json",
+      "metric_components": {
+        "accuracy": 0.9997003296373989,
+        "cost_regular": 1.6432725983356444,
+        "cost_100": 2,
+        "time_regular": 0.9832370487036711,
+        "time_100": 2
+      },
+      "components": {
+        "accuracy": 0.9997003296373989,
+        "speed": 1.4916185243518356,
+        "cost": 1.8216362991678223
+      },
+      "score": 1.437651717719019
+    },
+    {
+      "id": "pplx_flash13",
+      "name": "Perplexity Decider Flash v1.3",
+      "accuracy": 0.8933333333333333,
+      "time_regular": 0.2708154000029026,
+      "time_100": 0.5570392000008724,
+      "native_100": true,
+      "workflow_calls": 1,
+      "cost_regular": 3.31772e-05,
+      "cost_100": 0.0016571,
+      "source": "current_run/decision_pplx_flash13_20261112_v01/summary.json",
+      "cost_assumption": "Perplexity Decider Flash v1.2",
+      "cost_source": "current_run/decision_pplx_flash12_scaling_20261028_v01/summary.json",
+      "metric_components": {
+        "accuracy": 0.9637398861252622,
+        "cost_regular": 2,
+        "cost_100": 0.8996150151998743,
+        "time_regular": 1.7801403956701638,
+        "time_100": 2
+      },
+      "components": {
+        "accuracy": 0.9637398861252622,
+        "speed": 1.8900701978350818,
+        "cost": 1.449807507599937
+      },
+      "score": 1.4345391971867603
+    },
+    {
+      "id": "pplx13",
+      "name": "Perplexity Decider v1.3",
+      "accuracy": 0.9666666666666667,
+      "time_regular": 0.37198535000061383,
+      "time_100": 1.351987600002758,
+      "native_100": true,
+      "workflow_calls": 1,
+      "cost_regular": 2.0551599999999998e-05,
+      "cost_100": 0.00016918600000000002,
+      "source": "current_run/decision_pplx13_20261112_v01/summary.json",
+      "cost_assumption": "Perplexity Decider v1.2",
+      "cost_source": "current_run/decision_pplx12_scaling_20261028_v01/summary.json",
+      "metric_components": {
+        "accuracy": 1.0428528618519628,
+        "cost_regular": 2,
+        "cost_100": 2,
+        "time_regular": 1.2959903751960802,
+        "time_100": 1.1625975773275492
+      },
+      "components": {
+        "accuracy": 1.0428528618519628,
+        "speed": 1.2292939762618147,
+        "cost": 2
+      },
+      "score": 1.4240489460379258
     },
     {
       "id": "microsoft",
@@ -4733,18 +6137,18 @@
       "workflow_calls": 1,
       "source": "current_run/microsoft_scaling/summary.json",
       "metric_components": {
-        "accuracy": 1.0004531037607614,
-        "cost_regular": 2,
+        "accuracy": 0.9925082409349716,
+        "cost_regular": 1.9183903037684178,
         "cost_100": 2,
-        "time_regular": 0.9878227732050883,
-        "time_100": 1.623609162218011
+        "time_regular": 0.9742588408726232,
+        "time_100": 1.3382979635833177
       },
       "components": {
-        "accuracy": 1.0004531037607614,
-        "speed": 1.3057159677115497,
-        "cost": 2
+        "accuracy": 0.9925082409349716,
+        "speed": 1.1562784022279704,
+        "cost": 1.959195151884209
       },
-      "score": 1.4353896904907704
+      "score": 1.369327265015717
     },
     {
       "id": "joey_paid",
@@ -4758,18 +6162,18 @@
       "workflow_calls": 1,
       "source": "current_run/decision_joey_paid_scaling_20261029_v01/summary.json",
       "metric_components": {
-        "accuracy": 0.7829632985953784,
+        "accuracy": 0.7767455798621515,
         "cost_regular": 2,
         "cost_100": 2,
-        "time_regular": 1.059490826578923,
-        "time_100": 1.9541459138054262
+        "time_regular": 1.0449428102055442,
+        "time_100": 1.610750639900184
       },
       "components": {
-        "accuracy": 0.7829632985953784,
-        "speed": 1.5068183701921747,
+        "accuracy": 0.7767455798621515,
+        "speed": 1.327846725052864,
         "cost": 2
       },
-      "score": 1.4299272229291844
+      "score": 1.368197434971672
     },
     {
       "id": "mercury_paid",
@@ -4783,18 +6187,18 @@
       "workflow_calls": 1,
       "source": "current_run/decision_mercury_scaling_replication_20261013_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0077027639329406,
+        "accuracy": 0.9997003296373989,
         "cost_regular": 2,
         "cost_100": 2,
-        "time_regular": 0.8311042908971478,
-        "time_100": 1.4323802501275094
+        "time_regular": 0.8196922819126071,
+        "time_100": 1.180673044000234
       },
       "components": {
-        "accuracy": 1.0077027639329406,
-        "speed": 1.1317422705123286,
+        "accuracy": 0.9997003296373989,
+        "speed": 1.0001826629564206,
         "cost": 2
       },
-      "score": 1.3798150114817564
+      "score": 1.3332943308646064
     },
     {
       "id": "gemini_decision1",
@@ -4808,18 +6212,43 @@
       "cost_100": 0.0009939699999999998,
       "source": "current_run/decision_gemini_decision1_20261111_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.065700045310376,
-        "cost_regular": 0.7436475002878196,
-        "cost_100": 1.5512362105999178,
-        "time_regular": 1.095529779709014,
-        "time_100": 2
+        "accuracy": 1.0572370392568176,
+        "cost_regular": 0.6937765993221899,
+        "cost_100": 1.4997958104245719,
+        "time_regular": 1.0804869074415933,
+        "time_100": 1.7701523722425898
       },
       "components": {
-        "accuracy": 1.065700045310376,
-        "speed": 1.5477648898545069,
-        "cost": 1.1474418554438688
+        "accuracy": 1.0572370392568176,
+        "speed": 1.4253196398420915,
+        "cost": 1.096786204873381
       },
-      "score": 1.2536355968695838
+      "score": 1.19311429465743
+    },
+    {
+      "id": "bison",
+      "name": "Bison 1",
+      "accuracy": 0.9666666666666667,
+      "time_regular": 0.4549478499975521,
+      "time_100": 0.8926504499977455,
+      "native_100": true,
+      "workflow_calls": 1,
+      "cost_regular": 0.000111404,
+      "cost_100": 0.00099689,
+      "source": "current_run/decision_bison_20261127_v01/summary.json",
+      "metric_components": {
+        "accuracy": 1.0428528618519628,
+        "cost_regular": 0.6491124421075589,
+        "cost_100": 1.4954027442222426,
+        "time_regular": 1.0596586692679935,
+        "time_100": 1.7608432375114627
+      },
+      "components": {
+        "accuracy": 1.0428528618519628,
+        "speed": 1.410250953389728,
+        "cost": 1.0722575931649008
+      },
+      "score": 1.175120469468864
     },
     {
       "id": "luna",
@@ -4833,43 +6262,18 @@
       "workflow_calls": 1,
       "source": "data/exports/decision_scaling_four_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0077027639329406,
-        "cost_regular": 0.5979377487811652,
-        "cost_100": 0.9885127941082188,
-        "time_regular": 1.481618358633032,
+        "accuracy": 0.9997003296373989,
+        "cost_regular": 0.5578385159570978,
+        "cost_100": 0.9557328129809664,
+        "time_regular": 1.461274050216421,
         "time_100": 2
       },
       "components": {
-        "accuracy": 1.0077027639329406,
-        "speed": 1.740809179316516,
-        "cost": 0.793225271444692
+        "accuracy": 0.9997003296373989,
+        "speed": 1.7306370251082104,
+        "cost": 0.7567856644690321
       },
-      "score": 1.1805790715647162
-    },
-    {
-      "id": "mammoth_paid",
-      "name": "Mammoth 1",
-      "accuracy": 0.9466666666666667,
-      "cost_regular": 0.000111526,
-      "cost_100": 0.00098613,
-      "time_regular": 0.5365364000899717,
-      "time_100": 1.104191950056702,
-      "native_100": true,
-      "workflow_calls": 1,
-      "source": "current_run/decision_mammoth_paid_scaling_20261029_v01/summary.json",
-      "metric_components": {
-        "accuracy": 1.0294517444494788,
-        "cost_regular": 0.6950116228502771,
-        "cost_100": 1.5635689576932048,
-        "time_regular": 0.9110308846566155,
-        "time_100": 1.7269756799643
-      },
-      "components": {
-        "accuracy": 1.0294517444494788,
-        "speed": 1.3190032823104576,
-        "cost": 1.129290290271741
-      },
-      "score": 1.159248439010559
+      "score": 1.1623743397382138
     },
     {
       "id": "pplx_flash12",
@@ -4883,18 +6287,43 @@
       "workflow_calls": 1,
       "source": "current_run/decision_pplx_flash12_scaling_20261028_v01/summary.json",
       "metric_components": {
-        "accuracy": 0.9569551427276847,
+        "accuracy": 0.9493557087204075,
         "cost_regular": 2,
-        "cost_100": 0.9304702530022328,
-        "time_regular": 1.1919180241742122,
-        "time_100": 0.6915346259616955
+        "cost_100": 0.8996150151998743,
+        "time_regular": 1.1755516314727272,
+        "time_100": 0.5700136481168853
       },
       "components": {
-        "accuracy": 0.9569551427276847,
-        "speed": 0.9417263250679538,
-        "cost": 1.4652351265011165
+        "accuracy": 0.9493557087204075,
+        "speed": 0.8727826397948062,
+        "cost": 1.449807507599937
       },
-      "score": 1.1213055314322518
+      "score": 1.0906486187050501
+    },
+    {
+      "id": "mammoth_paid",
+      "name": "Mammoth 1",
+      "accuracy": 0.9466666666666667,
+      "cost_regular": 0.000111526,
+      "cost_100": 0.00098613,
+      "time_regular": 0.5365364000899717,
+      "time_100": 1.104191950056702,
+      "native_100": true,
+      "workflow_calls": 1,
+      "source": "current_run/decision_mammoth_paid_scaling_20261029_v01/summary.json",
+      "metric_components": {
+        "accuracy": 1.0212765957446808,
+        "cost_regular": 0.6484023680626088,
+        "cost_100": 1.511719592434782,
+        "time_regular": 0.8985213924607897,
+        "time_100": 1.4235002421991745
+      },
+      "components": {
+        "accuracy": 1.0212765957446808,
+        "speed": 1.161010817329982,
+        "cost": 1.0800609802486953
+      },
+      "score": 1.0874494644411195
     },
     {
       "id": "span02",
@@ -4908,43 +6337,18 @@
       "workflow_calls": 1,
       "source": "current_run/decision_span02_scaling_20261015_v01/summary.json",
       "metric_components": {
-        "accuracy": 0.9134571816946081,
+        "accuracy": 0.9062031765058435,
         "cost_regular": 2,
-        "cost_100": 0.9136538612526666,
-        "time_regular": 0.92212302295648,
-        "time_100": 0.8263231037772935
+        "cost_100": 0.8833562702581842,
+        "time_regular": 0.9094612230619425,
+        "time_100": 0.6811162149000656
       },
       "components": {
-        "accuracy": 0.9134571816946081,
-        "speed": 0.8742230633668867,
-        "cost": 1.4568269306263333
+        "accuracy": 0.9062031765058435,
+        "speed": 0.7952887189810041,
+        "cost": 1.4416781351290922
       },
-      "score": 1.0815023918959428
-    },
-    {
-      "id": "d1_ultra",
-      "name": "Liquid d1-ultra",
-      "accuracy": 0.9666666666666667,
-      "cost_regular": 0.00013962816,
-      "cost_100": 0.007603469999999999,
-      "time_regular": 0.4604162499890663,
-      "time_100": 1.1956261500017717,
-      "native_100": true,
-      "workflow_calls": 1,
-      "source": "current_run/decision_d1_ultra_scaling_20261015_v01/summary.json",
-      "metric_components": {
-        "accuracy": 1.0512007249660174,
-        "cost_regular": 0.555130614411878,
-        "cost_100": 0.5,
-        "time_regular": 1.0616506937712353,
-        "time_100": 1.5949071068389171
-      },
-      "components": {
-        "accuracy": 1.0512007249660174,
-        "speed": 1.3282789003050763,
-        "cost": 0.527565307205939
-      },
-      "score": 0.9690149774923442
+      "score": 1.0477233435386466
     },
     {
       "id": "drex_max",
@@ -4958,18 +6362,68 @@
       "workflow_calls": 7,
       "source": "current_run/decision_drex_max_split_scaling_20261021_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0367014046216585,
-        "cost_regular": 1.0778291290527124,
-        "cost_100": 1.1108293646248035,
-        "time_regular": 0.8780450599804535,
+        "accuracy": 1.0284686844471083,
+        "cost_regular": 1.0055471544181518,
+        "cost_100": 1.0739932550417721,
+        "time_regular": 0.8659885007458574,
         "time_100": 0.5
       },
       "components": {
-        "accuracy": 1.0367014046216585,
-        "speed": 0.6890225299902267,
-        "cost": 1.094329246838758
+        "accuracy": 1.0284686844471083,
+        "speed": 0.6829942503729287,
+        "cost": 1.039770204729962
       },
-      "score": 0.9400177271502144
+      "score": 0.917077713183333
+    },
+    {
+      "id": "d1_ultra",
+      "name": "Liquid d1-ultra",
+      "accuracy": 0.9666666666666667,
+      "cost_regular": 0.00013962816,
+      "cost_100": 0.007603469999999999,
+      "time_regular": 0.4604162499890663,
+      "time_100": 1.1956261500017717,
+      "native_100": true,
+      "workflow_calls": 1,
+      "source": "current_run/decision_d1_ultra_scaling_20261015_v01/summary.json",
+      "metric_components": {
+        "accuracy": 1.0428528618519628,
+        "cost_regular": 0.5179021373664918,
+        "cost_100": 0.5,
+        "time_regular": 1.0470730199600669,
+        "time_100": 1.3146396207023114
+      },
+      "components": {
+        "accuracy": 1.0428528618519628,
+        "speed": 1.180856320331189,
+        "cost": 0.5089510686832459
+      },
+      "score": 0.9108867502887993
+    },
+    {
+      "id": "heygen_turbo",
+      "name": "HeyGen Decision 1 Turbo",
+      "accuracy": 0.9333333333333333,
+      "time_regular": 0.806426700000884,
+      "time_100": 1.4644155999994837,
+      "native_100": true,
+      "workflow_calls": 1,
+      "cost_regular": 0.0001849663200132119,
+      "cost_100": 0.00707112000050508,
+      "source": "current_run/decision_heygen_turbo_20261127_v01/summary.json",
+      "metric_components": {
+        "accuracy": 1.0068924183398262,
+        "cost_regular": 0.5,
+        "cost_100": 0.5,
+        "time_regular": 0.5978093648365218,
+        "time_100": 1.0733411391825163
+      },
+      "components": {
+        "accuracy": 1.0068924183398262,
+        "speed": 0.835575252009519,
+        "cost": 0.5
+      },
+      "score": 0.7808225567831151
     },
     {
       "id": "clef",
@@ -4983,18 +6437,18 @@
       "workflow_calls": 2,
       "source": "data/exports/decision_clef_full_v01/summary.json",
       "metric_components": {
-        "accuracy": 0.978704123244223,
+        "accuracy": 0.9709319748276896,
         "cost_regular": 0.5,
         "cost_100": 0.5,
-        "time_regular": 0.7625099856073437,
-        "time_100": 1.0768273551270806
+        "time_regular": 0.7520398545998865,
+        "time_100": 0.8876002242612838
       },
       "components": {
-        "accuracy": 0.978704123244223,
-        "speed": 0.9196686703672121,
+        "accuracy": 0.9709319748276896,
+        "speed": 0.8198200394305852,
         "cost": 0.5
       },
-      "score": 0.7994575978704783
+      "score": 0.7635840047527582
     },
     {
       "id": "morph",
@@ -5008,18 +6462,18 @@
       "cost_100": 0.0037714168,
       "source": "current_run/decision_morph_20261108_v01/summary.json",
       "metric_components": {
-        "accuracy": 1.0294517444494788,
-        "cost_regular": 0.615278627349687,
+        "accuracy": 1.0212765957446808,
+        "cost_regular": 0.5740164709127344,
         "cost_100": 0.5,
-        "time_regular": 0.5917450815438161,
+        "time_regular": 0.5836197472613447,
         "time_100": 0.5
       },
       "components": {
-        "accuracy": 1.0294517444494788,
-        "speed": 0.545872540771908,
-        "cost": 0.5576393136748434
+        "accuracy": 1.0212765957446808,
+        "speed": 0.5418098736306723,
+        "cost": 0.5370082354563672
       },
-      "score": 0.7109878662987434
+      "score": 0.7000315682772401
     }
   ],
   "performance_ranking": [
@@ -5032,11 +6486,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0434782608695652,
-        "regular_speed": 1.0,
+        "accuracy": 1.0455180117285674,
+        "regular_speed": 0.8694802341609892,
         "batch_speed": 0.9900185739520405
       },
-      "performance_score": 1.0192437739227926,
+      "performance_score": 0.9876337078925411,
       "free": false
     },
     {
@@ -5048,12 +6502,29 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0072463768115942,
-        "regular_speed": 0.9440993592134819,
+        "accuracy": 1.0092153029879922,
+        "regular_speed": 0.820875731920178,
         "batch_speed": 1.0
       },
-      "performance_score": 0.9896480282091675,
+      "performance_score": 0.9598265844740406,
       "free": false
+    },
+    {
+      "id": "pplx_flash13",
+      "name": "Perplexity Decider Flash v1.3",
+      "accuracy": 0.8933333333333333,
+      "time_regular": 0.2708154000029026,
+      "time_100": 0.5570392000008724,
+      "native_100": true,
+      "workflow_calls": 1,
+      "free": true,
+      "live_web_retrieval": false,
+      "performance_components": {
+        "accuracy": 0.9729125942474168,
+        "regular_speed": 1.0,
+        "batch_speed": 0.7171254733606919
+      },
+      "performance_score": 0.9157376654638814
     },
     {
       "id": "pplx12",
@@ -5064,11 +6535,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0434782608695652,
-        "regular_speed": 0.6902103431084465,
+        "accuracy": 1.0455180117285674,
+        "regular_speed": 0.6001242507462689,
         "batch_speed": 0.6235591685159205
       },
-      "performance_score": 0.8501815083408744,
+      "performance_score": 0.828679860679831,
       "free": false
     },
     {
@@ -5080,12 +6551,46 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0144927536231885,
-        "regular_speed": 0.89369302414605,
+        "accuracy": 1.0164758447361073,
+        "regular_speed": 0.7770484199025501,
         "batch_speed": 0.4044443551254371
       },
-      "performance_score": 0.8317807216294659,
+      "performance_score": 0.8036111161250505,
       "free": false
+    },
+    {
+      "id": "d12",
+      "name": "Liquid d1.2",
+      "accuracy": 0.96,
+      "time_regular": 0.45586550000007264,
+      "time_100": 0.7613768999872264,
+      "native_100": true,
+      "workflow_calls": 1,
+      "free": false,
+      "live_web_retrieval": false,
+      "performance_components": {
+        "accuracy": 1.0455180117285674,
+        "regular_speed": 0.5940686452536098,
+        "batch_speed": 0.5246639344952396
+      },
+      "performance_score": 0.8024421508014961
+    },
+    {
+      "id": "groundhog",
+      "name": "Groundhog 1",
+      "accuracy": 0.9266666666666666,
+      "time_regular": 0.43678424999234267,
+      "time_100": 0.7204845499945804,
+      "native_100": true,
+      "workflow_calls": 1,
+      "free": false,
+      "live_web_retrieval": false,
+      "performance_components": {
+        "accuracy": 1.0092153029879922,
+        "regular_speed": 0.6200209829169672,
+        "batch_speed": 0.5544421458920826
+      },
+      "performance_score": 0.7982234336962586
     },
     {
       "id": "gemini_decision1",
@@ -5098,11 +6603,79 @@
       "free": false,
       "live_web_retrieval": false,
       "performance_components": {
-        "accuracy": 1.0652173913043477,
-        "regular_speed": 0.6980805529278273,
+        "accuracy": 1.0672996369729126,
+        "regular_speed": 0.6069672426229201,
         "batch_speed": 0.4498724908567135
       },
-      "performance_score": 0.819596956598309
+      "performance_score": 0.7978597518563647
+    },
+    {
+      "id": "microsoft11",
+      "name": "Microsoft Decision 1.1",
+      "accuracy": 0.9266666666666666,
+      "time_regular": 0.490308449981967,
+      "time_100": 0.6544704500120133,
+      "native_100": true,
+      "workflow_calls": 1,
+      "free": false,
+      "live_web_retrieval": false,
+      "performance_components": {
+        "accuracy": 1.0092153029879922,
+        "regular_speed": 0.5523367994430096,
+        "batch_speed": 0.6103667476106128
+      },
+      "performance_score": 0.7952835382574017
+    },
+    {
+      "id": "d12_ultra",
+      "name": "Liquid d1.2-ultra",
+      "accuracy": 0.96,
+      "time_regular": 0.4621931999863591,
+      "time_100": 0.8105931500031147,
+      "native_100": true,
+      "workflow_calls": 1,
+      "free": false,
+      "live_web_retrieval": false,
+      "performance_components": {
+        "accuracy": 1.0455180117285674,
+        "regular_speed": 0.5859354919347478,
+        "batch_speed": 0.4928082601975501
+      },
+      "performance_score": 0.7924449438973582
+    },
+    {
+      "id": "bison",
+      "name": "Bison 1",
+      "accuracy": 0.9666666666666667,
+      "time_regular": 0.4549478499975521,
+      "time_100": 0.8926504499977455,
+      "native_100": true,
+      "workflow_calls": 1,
+      "free": false,
+      "live_web_retrieval": false,
+      "performance_components": {
+        "accuracy": 1.0527785534766825,
+        "regular_speed": 0.5952669080738809,
+        "batch_speed": 0.44750663597614904
+      },
+      "performance_score": 0.7870826627508487
+    },
+    {
+      "id": "pplx13",
+      "name": "Perplexity Decider v1.3",
+      "accuracy": 0.9666666666666667,
+      "time_regular": 0.37198535000061383,
+      "time_100": 1.351987600002758,
+      "native_100": true,
+      "workflow_calls": 1,
+      "free": true,
+      "live_web_retrieval": false,
+      "performance_components": {
+        "accuracy": 1.0527785534766825,
+        "regular_speed": 0.7280270580614417,
+        "batch_speed": 0.29546646728140985
+      },
+      "performance_score": 0.7822626580740542
     },
     {
       "id": "d11",
@@ -5113,11 +6686,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.036231884057971,
-        "regular_speed": 0.7272818233533096,
+        "accuracy": 1.0382574699804523,
+        "regular_speed": 0.6323571700702667,
         "batch_speed": 0.3708964564980542
       },
-      "performance_score": 0.7926605119918264,
+      "performance_score": 0.7699421416323063,
       "free": false
     },
     {
@@ -5129,11 +6702,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0507246376811594,
-        "regular_speed": 0.6764925217467711,
+        "accuracy": 1.0527785534766825,
+        "regular_speed": 0.5881968762165406,
         "batch_speed": 0.3341069447004774
       },
-      "performance_score": 0.7780121854523918,
+      "performance_score": 0.7569652319675957,
       "free": false
     },
     {
@@ -5145,11 +6718,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0289855072463767,
-        "regular_speed": 0.5805163451278704,
+        "accuracy": 1.0309969282323372,
+        "regular_speed": 0.5047474876960624,
         "batch_speed": 0.3617731500040129
       },
-      "performance_score": 0.7500651274061592,
+      "performance_score": 0.7321286235411875,
       "free": false
     },
     {
@@ -5161,11 +6734,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0,
-        "regular_speed": 0.6294487657805784,
+        "accuracy": 1.0019547612398771,
+        "regular_speed": 0.5472932602632429,
         "batch_speed": 0.3401195557097414
       },
-      "performance_score": 0.74239208037258,
+      "performance_score": 0.7228305846131846,
       "free": false
     },
     {
@@ -5179,11 +6752,11 @@
       "free": true,
       "live_web_retrieval": true,
       "performance_components": {
-        "accuracy": 1.0072463768115942,
-        "regular_speed": 0.48933475012069044,
+        "accuracy": 1.0092153029879922,
+        "regular_speed": 0.42546689311804703,
         "batch_speed": 0.3739075930124375
       },
-      "performance_score": 0.7194337741890791
+      "performance_score": 0.7044512730266173
     },
     {
       "id": "mercury_paid",
@@ -5194,11 +6767,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 1.0072463768115942,
-        "regular_speed": 0.5295864646274362,
+        "accuracy": 1.0092153029879922,
+        "regular_speed": 0.46046496327275366,
         "batch_speed": 0.3000602273118734
       },
-      "performance_score": 0.7110348613906246,
+      "performance_score": 0.6947389491401529,
       "free": false
     },
     {
@@ -5210,12 +6783,29 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 0.9565217391304347,
-        "regular_speed": 0.759499932152626,
+        "accuracy": 0.9583915107511868,
+        "regular_speed": 0.6603701788533207,
         "batch_speed": 0.14486518998123996
       },
-      "performance_score": 0.7043521500986838,
+      "performance_score": 0.6805045975842335,
       "free": false
+    },
+    {
+      "id": "heygen_turbo",
+      "name": "HeyGen Decision 1 Turbo",
+      "accuracy": 0.9333333333333333,
+      "time_regular": 0.806426700000884,
+      "time_100": 1.4644155999994837,
+      "native_100": true,
+      "workflow_calls": 1,
+      "free": false,
+      "live_web_retrieval": false,
+      "performance_components": {
+        "accuracy": 1.0164758447361073,
+        "regular_speed": 0.3358214702000885,
+        "batch_speed": 0.27278253521829976
+      },
+      "performance_score": 0.6603889237226507
     },
     {
       "id": "drex_max",
@@ -5226,11 +6816,11 @@
       "native_100": false,
       "workflow_calls": 7,
       "performance_components": {
-        "accuracy": 1.036231884057971,
-        "regular_speed": 0.5594975073425281,
+        "accuracy": 1.0382574699804523,
+        "regular_speed": 0.4864720236966711,
         "batch_speed": 0.06850130311190318
       },
-      "performance_score": 0.6751156446425932,
+      "performance_score": 0.6578720666923696,
       "free": false
     },
     {
@@ -5242,11 +6832,11 @@
       "native_100": false,
       "workflow_calls": 2,
       "performance_components": {
-        "accuracy": 0.9782608695652174,
-        "regular_speed": 0.48587761120208683,
+        "accuracy": 0.980173135995532,
+        "regular_speed": 0.4224609791615725,
         "batch_speed": 0.2255777129894886
       },
-      "performance_score": 0.6669942658305026,
+      "performance_score": 0.6520962410355313,
       "free": false
     },
     {
@@ -5258,11 +6848,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 0.7826086956521738,
-        "regular_speed": 0.6751162366728404,
+        "accuracy": 0.7841385087964255,
+        "regular_speed": 0.587000223548187,
         "batch_speed": 0.409361597274765
       },
-      "performance_score": 0.6624238063129883,
+      "performance_score": 0.6411597096039507,
       "free": false
     },
     {
@@ -5274,11 +6864,11 @@
       "native_100": true,
       "workflow_calls": 1,
       "performance_components": {
-        "accuracy": 0.9130434782608695,
-        "regular_speed": 0.5875843465468533,
+        "accuracy": 0.9148282602624964,
+        "regular_speed": 0.5108929752248899,
         "batch_speed": 0.1731011708171733
       },
-      "performance_score": 0.6466931184714414,
+      "performance_score": 0.628412666641764,
       "free": false
     },
     {
@@ -5292,11 +6882,28 @@
       "free": false,
       "live_web_retrieval": false,
       "performance_components": {
-        "accuracy": 1.0289855072463767,
-        "regular_speed": 0.37706481500315764,
+        "accuracy": 1.0309969282323372,
+        "regular_speed": 0.3278504036428156,
         "batch_speed": 0.05211363490111765
       },
-      "performance_score": 0.6217873660992572
+      "performance_score": 0.610489473752152
+    },
+    {
+      "id": "lingdt",
+      "name": "LingDT Decision Fast 1.0",
+      "accuracy": 0.7,
+      "time_regular": 0.8714748000202235,
+      "time_100": 6.591302499989979,
+      "native_100": false,
+      "workflow_calls": 4,
+      "free": true,
+      "live_web_retrieval": false,
+      "performance_components": {
+        "accuracy": 0.7623568835520803,
+        "regular_speed": 0.31075528517476125,
+        "batch_speed": 0.060605168702497575
+      },
+      "performance_score": 0.47401855524535486
     }
   ]
 }
